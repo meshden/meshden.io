@@ -154,6 +154,10 @@ section { padding-block: 4.5rem; }
 .foot { border-top: 1px solid var(--line); padding-block: 2rem 3rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 2rem;
   color: var(--muted); font-size: 0.9rem; }
 .foot p { margin: 0; }
+/* The studio behind MeshDen. */
+.foot .venture { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--muted); text-decoration: none; font-size: 0.85rem; }
+.foot .venture img { display: block; height: 26px; width: auto; opacity: 0.85; transition: opacity 0.15s; }
+.foot .venture:hover img { opacity: 1; }
 .foot p:nth-child(2) { flex: 1; min-width: 18em; }
 
 @media (max-width: 960px) {
