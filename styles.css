@@ -155,9 +155,10 @@ section { padding-block: 4.5rem; }
   color: var(--muted); font-size: 0.9rem; }
 .foot p { margin: 0; }
 /* The studio behind MeshDen. */
-.foot .venture { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--muted); text-decoration: none; font-size: 0.85rem; }
-.foot .venture img { display: block; height: 26px; width: auto; opacity: 0.85; transition: opacity 0.15s; }
-.foot .venture:hover img { opacity: 1; }
+/* Matches the credit on the other 32 Boroughs ventures. */
+.foot .venture { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-size: 14px; letter-spacing: 0.02em; }
+.foot .venture:hover { text-decoration: underline; }
+.foot .venture img { display: block; width: 28px; height: 28px; }
 .foot p:nth-child(2) { flex: 1; min-width: 18em; }
 
 @media (max-width: 960px) {
