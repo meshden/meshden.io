@@ -173,3 +173,31 @@ section { padding-block: 4.5rem; }
   html { scroll-behavior: auto; }
   .platform, .button { transition: none; }
 }
+
+/* Screenshots: a row of words beside a picture of the app. */
+.features .row:first-of-type, .care .row:first-of-type { margin-top: 2.5rem; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 3rem; align-items: center; margin-top: 4.5rem; }
+.row.flip { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.row.flip .say { order: 2; }
+.say p { color: var(--text-2); margin: 0.8rem 0 0; }
+.say h3 { font-size: 1.6rem; }
+.say ul { color: var(--text-2); margin: 1rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+.shot { margin: 0; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 80px #00000080, 0 0 0 1px #ffffff14; }
+.shot img, .thumbs img { display: block; width: 100%; height: auto; }
+.features .grid { margin-top: 4.5rem; }
+.sub { color: var(--text-2); margin: 0.9rem 0 0; max-width: 40em; }
+.thumbs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 2.2rem; }
+.thumbs figure { margin: 0; }
+.thumbs .frame { border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px #ffffff14; }
+.thumbs figcaption { margin-top: 0.6rem; font-size: 0.95rem; color: var(--text-2); }
+.note { margin: 1.6rem 0 0; font-size: 0.9rem; color: var(--text-2); }
+@media (prefers-color-scheme: light) {
+  .shot { box-shadow: 0 24px 60px #0f2a2629, 0 0 0 1px #0000001a; }
+  .thumbs .frame { box-shadow: 0 0 0 1px #0000001a; }
+}
+@media (max-width: 960px) {
+  .row { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 3.5rem; }
+  .row.flip { grid-template-columns: 1fr; }
+  .row.flip .say { order: 0; }
+  .thumbs { grid-template-columns: 1fr 1fr; }
+}

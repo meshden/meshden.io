@@ -3,17 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MeshDen: your MeshCore radio, as a chat app</title>
-  <meta name="description" content="MeshDen is a desktop app for MeshCore companion radios: channels and direct messages, searchable history, room servers, repeater admin and a map of the mesh. For Windows and macOS.">
+  <title>MeshDen: your MeshCore radio, on your desktop</title>
+  <meta name="description" content="MeshDen is the desktop app for MeshCore radios: channels and direct messages, searchable history, room servers and a map of the mesh, plus tools to look after your repeaters and your companion. For Windows and macOS.">
   <meta name="theme-color" content="#0f7b6c">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://meshden.io/">
-  <meta property="og:title" content="MeshDen: your MeshCore radio, as a chat app">
-  <meta property="og:description" content="Channels and direct messages, searchable history, room servers, repeater admin and a map of the mesh. For Windows and macOS.">
+  <meta property="og:title" content="MeshDen: your MeshCore radio, on your desktop">
+  <meta property="og:description" content="A chat app for your MeshCore radio, plus tools to look after your repeaters and your companion. For Windows and macOS.">
   <meta property="og:image" content="https://meshden.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MeshDen: your mesh radio, right on your desktop, beside a channel in the app">
+  <meta property="og:site_name" content="MeshDen">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://meshden.io/">
   <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
@@ -45,6 +50,7 @@
     </a>
     <nav>
       <a href="#features">Features</a>
+      <a href="#radio">Repeaters</a>
       <a href="#start">Get started</a>
       <a class="button small" href="#download">Download</a>
     </nav>
@@ -53,9 +59,9 @@
   <main>
     <section class="hero wrap">
       <div class="pitch">
-        <p class="eyebrow">For MeshCore companion radios</p>
-        <h1>Your mesh radio, as&nbsp;a&nbsp;chat&nbsp;app.</h1>
-        <p class="lede">MeshDen puts your MeshCore companion on your desktop: channels and direct messages in a sidebar, a history you can search, room servers, repeater admin and a map of the mesh. The radios carry every message. No internet or account needed.</p>
+        <p class="eyebrow">The desktop app for MeshCore</p>
+        <h1>Your mesh radio, right on your&nbsp;desktop.</h1>
+        <p class="lede">On the road, use your phone. At home, leave MeshDen open on your desktop: a simple chat app with everything you expect, plus the tools to look after your repeaters and your companion. The radios carry every message. No internet or account needed.</p>
         <div class="ctas">
           <a class="button" href="#download">Download for Windows or Mac</a>
           <a class="button ghost" href="#features">See what it does</a>
@@ -106,39 +112,79 @@
     </section>
 
     <section id="features" class="features wrap">
-      <h2>Everything your companion can do, on a&nbsp;real&nbsp;screen</h2>
-      <div class="grid">
-        <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H9l-5 4z"/></svg>
+      <h2>Everything you expect from a&nbsp;chat&nbsp;app</h2>
+      <div class="row">
+        <div class="say">
           <h3>Channels and direct messages</h3>
           <p>Public, hashtag and private channels and your contacts, side by side, with replies, mentions, emoji and unread counts. You can see your post got out: MeshDen counts the repeaters that pass it on.</p>
-        </article>
+        </div>
+        <figure class="shot"><img src="/shots/public.webp" alt="A channel in MeshDen: messages from people on the mesh, and how many repeaters heard your post" width="1600" height="1000" decoding="async"></figure>
+      </div>
+      <div class="row flip">
+        <div class="say">
+          <h3>A map of the mesh</h3>
+          <p>Every node that shares its position, and the links between repeaters, so you can see how your messages get around.</p>
+        </div>
+        <figure class="shot"><img src="/shots/map.webp" alt="The map: repeaters, companions and room servers, with the links between repeaters" width="1600" height="1000" decoding="async"></figure>
+      </div>
+      <div class="grid">
         <article>
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
           <h3>History you can search</h3>
           <p>Every message is kept on your computer and indexed, so you can find what someone said last week, even after the radio has forgotten it.</p>
         </article>
         <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V10M8 14a5.7 5.7 0 0 1 8 0M5 11a10 10 0 0 1 14 0"/><circle cx="12" cy="8" r="1.4"/></svg>
-          <h3>Room servers and repeaters</h3>
-          <p>Log in to room servers and catch up on what you missed. Look after your repeaters: status, neighbours, remote commands, and a logger that charts battery and noise over time.</p>
-        </article>
-        <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14"/></svg>
-          <h3>A map of the mesh</h3>
-          <p>Every node that shares its position, and the links between repeaters, so you can see how your messages get around.</p>
-        </article>
-        <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 7h6M9 17h6"/></svg>
-          <h3>Your companion at a glance</h3>
-          <p>Battery, contacts used, channel slots, adverts and how far they reached, transmit power and location, in one panel.</p>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H9l-5 4z"/></svg>
+          <h3>Room servers</h3>
+          <p>Log in to room servers and catch up on what you missed while you were out.</p>
         </article>
         <article>
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10-5 4V3l5 4L7 17"/></svg>
           <h3>Connects your way</h3>
-          <p>Bluetooth, USB or Wi-Fi. MeshDen remembers your companion and reconnects when it's back in range.</p>
+          <p>Plug your companion in by USB at home, or use Bluetooth or Wi-Fi. MeshDen remembers it and reconnects when it's back in range.</p>
         </article>
       </div>
+    </section>
+
+    <section id="radio" class="care wrap">
+      <h2>Look after your repeaters and your&nbsp;companion</h2>
+      <p class="sub">The jobs that are fiddly on a phone are easy at a desk.</p>
+      <div class="row">
+        <div class="say">
+          <h3>Manage your repeaters</h3>
+          <p>Log in once; MeshDen keeps the password in your system's keychain.</p>
+          <ul>
+            <li>Status and neighbours at a glance</li>
+            <li>Send remote commands</li>
+            <li>A logger that charts battery and noise over time</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="/shots/repeater.webp" alt="A repeater's status: battery, uptime, noise floor, packets and the repeaters it hears" width="1600" height="1000" loading="lazy" decoding="async"></figure>
+      </div>
+      <div class="row flip">
+        <div class="say">
+          <h3>Manage your companion</h3>
+          <p>Everything about your radio in one panel.</p>
+          <ul>
+            <li>Battery, contacts used and channel slots</li>
+            <li>Adverts and how far they reached</li>
+            <li>Transmit power and location</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="/shots/companion.webp" alt="The companion panel: battery, contacts, channels, storage and how far your last advert reached" width="1600" height="1000" loading="lazy" decoding="async"></figure>
+      </div>
+    </section>
+
+    <section class="themes wrap">
+      <h2>Make it yours</h2>
+      <p class="sub">Dark or light, or a theme: Terminal, Paper, High contrast, Night vision for the field, or your own. Themes are a folder of colours and fonts you can share.</p>
+      <div class="thumbs">
+        <figure><div class="frame"><img src="/shots/light.webp" alt="MeshDen in light mode" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Light</figcaption></figure>
+        <figure><div class="frame"><img src="/shots/terminal.webp" alt="MeshDen with the Terminal theme" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Terminal</figcaption></figure>
+        <figure><div class="frame"><img src="/shots/paper.webp" alt="MeshDen with the Paper theme" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Paper</figcaption></figure>
+        <figure><div class="frame"><img src="/shots/nightvision.webp" alt="MeshDen with the Night vision theme" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Night vision</figcaption></figure>
+      </div>
+      <p class="note">The names, places and messages in these pictures are made up.</p>
     </section>
 
     <section class="private wrap">
@@ -154,7 +200,7 @@
       <ol>
         <li><b>Get a companion radio.</b> Any MeshCore device running companion firmware, over Bluetooth, USB or Wi-Fi.</li>
         <li><b>Install MeshDen</b> on Windows or macOS.</li>
-        <li><b>Connect.</b> Your channels and contacts appear, and you're on the mesh.</li>
+        <li><b>Connect.</b> Your channels and contacts appear. Leave it running and it's there whenever you're home.</li>
       </ol>
     </section>
 
