@@ -206,3 +206,13 @@ section { padding-block: 4.5rem; }
   .row.flip .say { order: 0; }
   .thumbs { grid-template-columns: 1fr 1fr; }
 }
+
+/* Text pages (privacy). */
+.prose { max-width: 46rem; padding-block: 2rem 4rem; }
+.prose h1 { font-size: clamp(2.2rem, 4.4vw, 3.2rem); margin-bottom: 1rem; }
+.prose h2 { font-size: clamp(1.3rem, 2.2vw, 1.6rem); margin: 2.4rem 0 0.6rem; }
+.prose .lede { font-size: 1.15rem; color: var(--strong); }
+.prose .updated { color: var(--muted); font-size: 0.9rem; }
+.prose ul { padding-left: 1.2rem; }
+.prose li { margin-bottom: 0.6rem; }
+.prose a { color: var(--link); }

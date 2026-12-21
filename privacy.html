@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · MeshDen</title>
+  <meta name="description" content="What MeshDen keeps on your computer, what it sends over the internet, and what goes out over the mesh.">
+  <meta name="theme-color" content="#0f7b6c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://meshden.io/privacy.html">
+  <link rel="stylesheet" href="/styles.css">
+  </head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="/" aria-label="MeshDen home">
+      <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
+      <span>MeshDen</span>
+    </a>
+    <nav>
+      <a href="/#features">Features</a>
+      <a href="/#start">Get started</a>
+      <a class="button small" href="/#download">Download</a>
+    </nav>
+  </header>
+
+  <main class="prose wrap">
+    <h1>Privacy</h1>
+    <p class="lede">MeshDen has no account, no cloud service and no tracking. We don't collect anything about you or how you use it. This page lists everything the app keeps, everything it sends, and where.</p>
+    <p class="updated">Last updated 21 December 2026.</p>
+
+    <h2>On your computer</h2>
+    <ul>
+      <li><strong>Your history.</strong> Messages, contacts, channels, repeater readings and your settings are kept in a database in your user folder. They never leave your computer. Delete MeshDen's folder and they're gone.</li>
+      <li><strong>Channel keys</strong> are read from your radio when you connect and held in memory only. They're never written to disk.</li>
+      <li><strong>Repeater and room passwords</strong>, if you choose to save them, go in your system's keychain (Windows Credential Manager or the macOS Keychain), never in the database or the logs.</li>
+      <li><strong>Logs.</strong> MeshDen keeps a log of what it did, such as connecting and any errors, one file per day for the last 7 days, to help fix problems. Logs don't include message text, keys or passwords. If MeshDen crashes, it keeps a short crash report beside them.</li>
+    </ul>
+
+    <h2>Over the internet</h2>
+    <p>MeshDen talks to two places, and to nothing else:</p>
+    <ul>
+      <li><strong>GitHub</strong>, to check for updates: shortly after MeshDen starts and every six hours, and when you press Check now. It reads a small file listing the latest version. An update downloads from GitHub only when you choose to install it. You can turn the automatic check off in Settings &rsaquo; Updates.</li>
+      <li><strong>OpenStreetMap</strong>, for map tiles, only while the map is open. The tiles requested show which area you're looking at.</li>
+    </ul>
+    <p>As with any website, these services see your IP address when MeshDen asks them for something. Their own privacy policies apply: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>. MeshDen sends them nothing else: no identifier, no usage data and no messages.</p>
+
+    <h2>Over the mesh</h2>
+    <p>Your radio sends what you ask it to over the air, and MeshDen doesn't change how MeshCore works. Worth knowing:</p>
+    <ul>
+      <li>Channel messages can be read by anyone who has the channel's key. The Public channel's key is known to everyone.</li>
+      <li>Your name, and your location if you've turned location sharing on, go out in your radio's adverts. Anyone in range can hear them, and some people map them.</li>
+      <li>Direct messages are encrypted between you and the other person.</li>
+    </ul>
+
+    <h2>When you report a problem</h2>
+    <p>Settings &rsaquo; About &rsaquo; Report a problem copies a summary of your setup and recent log lines, with your user name removed from file paths, and opens an email to us. Nothing is sent until you send that email yourself, and you can read and edit it first. We use what you send only to fix the problem, and we don't share it.</p>
+
+    <h2>Questions</h2>
+    <p>Email <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a>. MeshDen is made by 32Boroughs LLC. If this changes, we'll update this page and the date above.</p>
+  </main>
+
+  <footer class="foot wrap">
+    <p class="brand small">
+      <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
+      <span>MeshDen</span>
+    </p>
+    <p>MeshDen is an independent app for <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a> radios. It isn't made by, or affiliated with, the MeshCore project.</p>
+    <a class="venture" href="https://32boroughs.com" target="_blank" rel="noopener">
+      <picture>
+        <source srcset="brand/32boroughs-mark-white.svg" media="(prefers-color-scheme: dark)" />
+        <img src="brand/32boroughs-mark.svg" alt="" width="28" height="28" />
+      </picture>
+      A 32 Boroughs Venture
+    </a>
+    <p><a href="/privacy.html">Privacy</a> · <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a> · © 2026 MeshDen</p>
+  </footer>
+
+  <!-- The Hop bubble mark, on its Signal teal tile. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="11" fill="#0f7b6c"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 7 H36 A7 7 0 0 1 43 14 V29 A7 7 0 0 1 36 36 H22 L13 43 V36 H12 A7 7 0 0 1 5 29 V14 A7 7 0 0 1 12 7 Z" stroke-width="3.4"/>
+        <path d="M14 28 L20 18.5 L28 28 L34 18.5" stroke-width="2.2"/>
+        <circle cx="20" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/>
+        <circle cx="34" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/>
+      </g>
+      <g fill="#fff"><circle cx="14" cy="28" r="3"/><circle cx="20" cy="18.5" r="3.4"/><circle cx="28" cy="28" r="3"/><circle cx="34" cy="18.5" r="3.4"/></g>
+    </symbol>
+  </svg>
+</body>
+</html>
