@@ -1,10 +1,11 @@
 # meshden.io
 
 The website for [MeshDen](https://meshden.io), a desktop app that makes a
-MeshCore companion radio feel like a chat app. One static page, served by
+MeshCore companion radio feel like a chat app. Two static pages, served by
 GitHub Pages from this repo's `main` branch.
 
-- `index.html`, `styles.css`: the page. No build step and no scripts.
+- `index.html`, `privacy.html`, `site.css`: the pages. No build step and no scripts.
+- `pics/`: close-ups of the app, taken in its demo mode. Everyone in them is made up.
 - `fonts/`: Inter and Space Grotesk, under the SIL Open Font License (see the
   licence files there).
 - `og.png`: the link preview image.

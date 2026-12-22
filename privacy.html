@@ -4,46 +4,81 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy · MeshDen</title>
-  <meta name="description" content="What MeshDen keeps on your computer, what it sends over the internet, and what goes out over the mesh.">
-  <meta name="theme-color" content="#0f7b6c">
+  <meta name="description" content="What MeshDen keeps on your computer, what it sends over the internet and your own network, and what goes out over the mesh.">
+  <meta name="theme-color" content="#a9dcd2">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="canonical" href="https://meshden.io/privacy.html">
-  <link rel="stylesheet" href="/styles.css">
-  </head>
+  <link rel="stylesheet" href="/site.css">
+</head>
 <body>
-  <header class="top wrap">
-    <a class="brand" href="/" aria-label="MeshDen home">
-      <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
-      <span>MeshDen</span>
-    </a>
-    <nav>
-      <a href="/#features">Features</a>
-      <a href="/#start">Get started</a>
-      <a class="button small" href="/#download">Download</a>
-    </nav>
-  </header>
-
-  <main class="prose wrap">
+<header class="hero short">
+  <nav class="in">
+    <a class="logo" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>MeshDen</a>
+    <a href="/#app">The app</a><a href="/#repeaters">Repeaters</a><a class="get" href="/#download">Download</a>
+  </nav>
+  <div class="in pitch">
     <h1>Privacy</h1>
-    <p class="lede">MeshDen has no account, no cloud service and no tracking. We don't collect anything about you or how you use it. This page lists everything the app keeps, everything it sends, and where.</p>
-    <p class="updated">Last updated 21 December 2026.</p>
+    <p>MeshDen has no account, no cloud service and no tracking. We don’t collect anything about you or how you use it. This page lists everything the app keeps, everything it sends, and where.</p>
+  </div>
+  <!-- The same cabin, with the curtains drawn. -->
+  <svg class="scene" viewBox="0 260 1440 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fcabb"/><stop offset="1" stop-color="#b9dfcf"/></linearGradient>
+      <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4aa392"/><stop offset="1" stop-color="#79bfae"/></linearGradient>
+      <linearGradient id="r3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#167d6d"/><stop offset="1" stop-color="#2f9382"/></linearGradient>
+      <linearGradient id="r4" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b574c"/><stop offset="1" stop-color="#0b4a41"/></linearGradient>
+      <radialGradient id="glow"><stop stop-color="#ffc766" stop-opacity=".55"/><stop offset="1" stop-color="#ffc766" stop-opacity="0"/></radialGradient>
+      <g id="mast"><path d="M-9 0 L-2 -58 H2 L9 0 M-7 -14 H7 M-5.3 -28 H5.3 M-4 -42 H4 M-7 -14 L5.3 -28 M7 -14 L-5.3 -28 M-5.3 -28 L4 -42" fill="none" stroke-width="2.4"/><path d="M0 -58 V-84" stroke-width="3"/><path d="M6 -40 l20 -7 v13 l-20 7z" stroke="none"/></g>
+      <g id="pine"><path d="M0 -58 L13 -32 H7 L19 -10 H4 V0 H-4 V-10 H-19 L-7 -32 H-13Z"/></g>
+    </defs>
+    <path fill="url(#r2)" d="M0 392 C160 350 300 400 470 420 S760 372 900 356 S1130 300 1240 330 S1390 372 1440 352 V640 H0Z"/>
+    <path fill="url(#r3)" d="M0 452 C180 410 330 470 520 476 S860 430 1010 424 S1290 452 1440 412 V640 H0Z"/>
+    <g fill="#0f6b5d"><use href="#pine" x="700" y="460"/><use href="#pine" x="732" y="456"/><use href="#pine" x="1388" y="436"/><use href="#pine" x="1420" y="428"/></g>
+    <path fill="url(#r4)" d="M0 520 C200 480 420 552 640 552 S900 506 1040 506 S1300 520 1440 492 V640 H0Z"/>
+    <g fill="#083f37"><use href="#pine" transform="translate(945 520) scale(1.5)"/><use href="#pine" transform="translate(994 524) scale(1.15)"/><use href="#pine" transform="translate(1398 512) scale(1.8)"/><use href="#pine" transform="translate(1352 520) scale(1.25)"/></g>
+    <!-- The den -->
+    <ellipse cx="1180" cy="450" rx="230" ry="120" fill="url(#glow)"/>
+    <g>
+      <path d="M1163 372 V318" stroke="#06302a" stroke-width="4"/><path d="M1155 330 H1171 M1157 340 H1169" stroke="#06302a" stroke-width="2.5"/>
+      <path d="M1262 402 v-44 h22 v60z" fill="#5a3426"/>
+      <path d="M1078 420 H1290 V530 H1078Z" fill="#7a4934"/><path d="M1078 440H1290M1078 458H1290M1078 476H1290M1078 494H1290M1078 512H1290" stroke="#643a29" stroke-width="2.5"/>
+      <path d="M1078 420 H1290 V432 H1078Z" fill="#4d2c20"/>
+      <path d="M1058 426 L1118 366 H1254 L1310 426Z" fill="#06302a"/><path d="M1118 366 H1254 L1259 371 H1113Z" fill="#1d7a6b"/>
+      <rect x="1102" y="446" width="112" height="62" rx="2" fill="#ffd27a"/><rect x="1102" y="446" width="112" height="62" rx="2" fill="none" stroke="#4d2c20" stroke-width="5"/>
+      <path d="M1105 449 H1158 Q1152 480 1157 505 H1105Z M1211 449 H1158 Q1164 480 1159 505 H1211Z" fill="#f29a4a"/><path d="M1116 450 V505 M1128 450 Q1126 480 1128 505 M1141 450 Q1138 480 1141 505 M1200 450 V505 M1188 450 Q1190 480 1188 505 M1175 450 Q1178 480 1175 505" fill="none" stroke="#d97f33" stroke-width="2.4"/><path d="M1100 449 H1216" stroke="#4d2c20" stroke-width="4"/>
+      <path d="M1232 446 H1268 V530 H1232Z" fill="#0f7b6c"/><circle cx="1261" cy="490" r="2.5" fill="#ffd27a"/>
+      <path d="M1068 530 H1300 V538 H1068Z" fill="#4d2c20"/><path d="M1098 538 L1050 580 H1236 L1216 538Z" fill="#ffc766" opacity=".16"/>
+    </g>
+    <path fill="#fff" d="M0 578 C240 552 420 592 640 590 S960 560 1130 568 S1350 580 1440 562 V640 H0Z"/>
+  </svg>
+</header>
+
+  <main class="prose">
+    <p class="updated">Last updated 22 December 2026. Covers MeshDen 0.3.0, which adds sharing.</p>
 
     <h2>On your computer</h2>
     <ul>
-      <li><strong>Your history.</strong> Messages, contacts, channels, repeater readings and your settings are kept in a database in your user folder. They never leave your computer. Delete MeshDen's folder and they're gone.</li>
+      <li><strong>Your history.</strong> Messages, contacts, channels, repeater readings and your settings are kept in a database in your user folder. They stay there, unless you share them with your own other computers (see below). Delete MeshDen's folder and they're gone.</li>
       <li><strong>Channel keys</strong> are read from your radio when you connect and held in memory only. They're never written to disk.</li>
-      <li><strong>Repeater and room passwords</strong>, if you choose to save them, go in your system's keychain (Windows Credential Manager or the macOS Keychain), never in the database or the logs.</li>
-      <li><strong>Logs.</strong> MeshDen keeps a log of what it did, such as connecting and any errors, one file per day for the last 7 days, to help fix problems. Logs don't include message text, keys or passwords. If MeshDen crashes, it keeps a short crash report beside them.</li>
+      <li><strong>Repeater and room passwords</strong>, if you choose to save them, go in your system's keychain (Windows Credential Manager or the macOS Keychain), never in the database or the logs. Since 0.3.0, passwords and keys you type in a repeater's console are left out of the history too; ones typed in earlier versions may still be there.</li>
+      <li><strong>Logs.</strong> MeshDen keeps a log of what it did, such as connecting and any errors, one file per day for the last 7 days, to help fix problems. Logs don't include message text, channel keys or passwords. If MeshDen crashes, it keeps a short crash report beside them.</li>
     </ul>
 
     <h2>Over the internet</h2>
-    <p>MeshDen talks to two places, and to nothing else:</p>
+    <p>MeshDen uses the internet for two things, and nothing else:</p>
     <ul>
       <li><strong>GitHub</strong>, to check for updates: shortly after MeshDen starts and every six hours, and when you press Check now. It reads a small file listing the latest version. An update downloads from GitHub only when you choose to install it. You can turn the automatic check off in Settings &rsaquo; Updates.</li>
       <li><strong>OpenStreetMap</strong>, for map tiles, only while the map is open. The tiles requested show which area you're looking at.</li>
     </ul>
     <p>As with any website, these services see your IP address when MeshDen asks them for something. Their own privacy policies apply: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>. MeshDen sends them nothing else: no identifier, no usage data and no messages.</p>
+
+    <h2>On your local network</h2>
+    <p>Two features use your own network, and only if you choose them:</p>
+    <ul>
+      <li><strong>A radio on Wi-Fi.</strong> MeshCore's Wi-Fi link isn't encrypted, so anyone on the same network could read your messages, channel keys and repeater passwords. Use it only on a network you trust.</li>
+      <li><strong>Sharing</strong>, which is off until you turn it on. It lets MeshDen on your other computers use this one's radio and history. Only computers you've paired with a code can connect, and the connection is encrypted. A paired computer can read your messages and send as you; you choose whether it may do more, and you can remove it at any time. While sharing is on, your computer's name is visible on your network, so the others can find it. MeshDen also keeps the names of paired computers and when each last connected.</li>
+    </ul>
 
     <h2>Over the mesh</h2>
     <p>Your radio sends what you ask it to over the air, and MeshDen doesn't change how MeshCore works. Worth knowing:</p>
@@ -54,40 +89,18 @@
     </ul>
 
     <h2>When you report a problem</h2>
-    <p>Settings &rsaquo; About &rsaquo; Report a problem copies a summary of your setup and recent log lines, with your user name removed from file paths, and opens an email to us. Nothing is sent until you send that email yourself, and you can read and edit it first. We use what you send only to fix the problem, and we don't share it.</p>
+    <p>Settings &rsaquo; About &rsaquo; Report a problem copies a summary of your setup and recent log lines, with your user name, network addresses and computer names removed, and opens an email to us. Nothing is sent until you send that email yourself, and you can read and edit it first. We use what you send only to fix the problem, and we don't share it.</p>
 
     <h2>Questions</h2>
     <p>Email <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a>. MeshDen is made by 32Boroughs LLC. If this changes, we'll update this page and the date above.</p>
   </main>
 
-  <footer class="foot wrap">
-    <p class="brand small">
-      <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
-      <span>MeshDen</span>
-    </p>
-    <p>MeshDen is an independent app for <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a> radios. It isn't made by, or affiliated with, the MeshCore project.</p>
-    <a class="venture" href="https://32boroughs.com" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="brand/32boroughs-mark-white.svg" media="(prefers-color-scheme: dark)" />
-        <img src="brand/32boroughs-mark.svg" alt="" width="28" height="28" />
-      </picture>
-      A 32 Boroughs Venture
-    </a>
-    <p><a href="/privacy.html">Privacy</a> · <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a> · © 2026 MeshDen</p>
-  </footer>
+<footer><div class="in">
+  <p>MeshDen is an independent app for <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a> radios. It isn’t made by, or affiliated with, the MeshCore project.</p>
+  <a class="venture" href="https://32boroughs.com"><img src="/brand/32boroughs-mark-white.svg" alt="" width="28" height="28">A 32 Boroughs Venture</a>
+  <p><a href="/privacy.html">Privacy</a> · © 2026 MeshDen</p>
+</div></footer>
 
-  <!-- The Hop bubble mark, on its Signal teal tile. -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="mark" viewBox="0 0 48 48">
-      <rect width="48" height="48" rx="11" fill="#0f7b6c"/>
-      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 7 H36 A7 7 0 0 1 43 14 V29 A7 7 0 0 1 36 36 H22 L13 43 V36 H12 A7 7 0 0 1 5 29 V14 A7 7 0 0 1 12 7 Z" stroke-width="3.4"/>
-        <path d="M14 28 L20 18.5 L28 28 L34 18.5" stroke-width="2.2"/>
-        <circle cx="20" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/>
-        <circle cx="34" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/>
-      </g>
-      <g fill="#fff"><circle cx="14" cy="28" r="3"/><circle cx="20" cy="18.5" r="3.4"/><circle cx="28" cy="28" r="3"/><circle cx="34" cy="18.5" r="3.4"/></g>
-    </symbol>
-  </svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#0f7b6c"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7 H36 A7 7 0 0 1 43 14 V29 A7 7 0 0 1 36 36 H22 L13 43 V36 H12 A7 7 0 0 1 5 29 V14 A7 7 0 0 1 12 7 Z" stroke-width="3.4"/><path d="M14 28 L20 18.5 L28 28 L34 18.5" stroke-width="2.2"/><circle cx="20" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/><circle cx="34" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/></g><g fill="#fff"><circle cx="14" cy="28" r="3"/><circle cx="20" cy="18.5" r="3.4"/><circle cx="28" cy="28" r="3"/><circle cx="34" cy="18.5" r="3.4"/></g></symbol></svg>
 </body>
 </html>

@@ -3,25 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MeshDen: your MeshCore radio, on your desktop</title>
-  <meta name="description" content="MeshDen is the desktop app for MeshCore radios: channels and direct messages, searchable history, room servers and a map of the mesh, plus tools to look after your repeaters and your companion. For Windows and macOS.">
-  <meta name="theme-color" content="#0f7b6c">
+  <title>MeshDen: a home base for your MeshCore radio</title>
+  <meta name="description" content="MeshDen is a desktop app for MeshCore radios: channels, direct messages, a history you can search, a map of the mesh, and tools to look after your repeaters. For Windows and macOS.">
+  <meta name="theme-color" content="#a9dcd2">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://meshden.io/">
-  <meta property="og:title" content="MeshDen: your MeshCore radio, on your desktop">
-  <meta property="og:description" content="A chat app for your MeshCore radio, plus tools to look after your repeaters and your companion. For Windows and macOS.">
-  <meta property="og:image" content="https://meshden.io/og.png">
+  <meta property="og:title" content="MeshDen: a home base for your MeshCore radio">
+  <meta property="og:description" content="Your mesh on your computer: channels, direct messages, a history you can search, and an eye on your repeaters. For Windows and macOS.">
+  <meta property="og:image" content="https://meshden.io/og.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="MeshDen: your mesh radio, right on your desktop, beside a channel in the app">
+  <meta property="og:image:alt" content="Evening hills with two repeater masts. A message hops from one to the next and down to a cabin with its lights on. A home base for your MeshCore radio.">
   <meta property="og:site_name" content="MeshDen">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://meshden.io/">
   <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/site.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -41,230 +41,123 @@
   </script>
 </head>
 <body>
-  <!-- The mesh behind the hero: nodes and links, repeaters ringed. -->
-  <svg class="mesh" aria-hidden="true" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice">
-    <g class="links">
-      <path d="M60 120 L230 70 L340 210 L180 300 L60 120 M230 70 L420 40 L520 160 L340 210 M520 160 L640 90 M180 300 L120 470 L300 520 L340 210 M300 520 L470 610 L560 470 L520 160 M120 470 L60 640 M470 610 L420 740 M1060 80 L1190 40 L1320 150 L1210 260 L1060 80 M1320 150 L1420 260 M1210 260 L1300 420 L1420 380 M1300 420 L1180 560 L1360 640 M1180 560 L1050 690 M1210 260 L1100 380 L1180 560"/>
+<header class="hero">
+  <nav class="in">
+    <a class="logo" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>MeshDen</a>
+    <a href="#app">The app</a><a href="#repeaters">Repeaters</a><a class="get" href="#download">Download</a>
+  </nav>
+  <div class="in pitch" id="top">
+    <h1>A home base for your MeshCore radio</h1>
+    <p>MeshDen puts your mesh on your computer: channels, direct messages, a history you can search, and an eye on your repeaters. Messages travel by radio, so it works with the internet off.</p>
+    <a class="btn" href="#download">Download for Windows or Mac</a>
+  </div>
+
+  <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Evening hills. Sam, on a trail, sends a message by radio. It hops to a repeater on Mesa Top, then to the ridge repeater, then down to a cabin with its lights on.">
+    <defs>
+      <linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fcabb"/><stop offset="1" stop-color="#b9dfcf"/></linearGradient>
+      <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4aa392"/><stop offset="1" stop-color="#79bfae"/></linearGradient>
+      <linearGradient id="r3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#167d6d"/><stop offset="1" stop-color="#2f9382"/></linearGradient>
+      <linearGradient id="r4" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b574c"/><stop offset="1" stop-color="#0b4a41"/></linearGradient>
+      <radialGradient id="glow"><stop stop-color="#ffc766" stop-opacity=".55"/><stop offset="1" stop-color="#ffc766" stop-opacity="0"/></radialGradient>
+      <g id="mast"><path d="M-9 0 L-2 -58 H2 L9 0 M-7 -14 H7 M-5.3 -28 H5.3 M-4 -42 H4 M-7 -14 L5.3 -28 M7 -14 L-5.3 -28 M-5.3 -28 L4 -42" fill="none" stroke-width="2.4"/><path d="M0 -58 V-84" stroke-width="3"/><path d="M6 -40 l20 -7 v13 l-20 7z" stroke="none"/></g>
+      <g id="pine"><path d="M0 -58 L13 -32 H7 L19 -10 H4 V0 H-4 V-10 H-19 L-7 -32 H-13Z"/></g>
+    </defs>
+    <circle cx="1010" cy="196" r="58" fill="#fff3cf"/>
+    <path fill="url(#r1)" d="M0 262 C90 214 150 226 236 246 S390 168 486 196 S650 262 742 226 S900 134 990 168 S1160 252 1260 208 S1390 178 1440 196 V640 H0Z"/>
+    <path fill="url(#r2)" d="M0 330 C110 300 170 330 262 312 S420 226 500 246 S640 340 742 322 S884 176 936 178 S1080 300 1196 318 S1370 268 1440 284 V640 H0Z"/>
+    <path fill="#33917f" opacity=".5" d="M936 178 C988 180 1080 300 1196 318 C1130 336 1050 330 1010 290 S960 200 936 178Z M500 246 C560 262 640 340 742 322 C690 346 610 344 570 312 S522 262 500 246Z"/>
+    <path fill="url(#r3)" d="M0 420 C120 372 236 392 340 430 S560 470 690 440 S900 372 1030 402 S1290 452 1440 390 V640 H0Z"/>
+    <g fill="#0f6b5d"><use href="#pine" x="612" y="466"/><use href="#pine" x="646" y="462" transform="translate(0 0)"/><use href="#pine" x="780" y="428"/><use href="#pine" x="812" y="420"/><use href="#pine" x="842" y="414"/><use href="#pine" x="36" y="420"/><use href="#pine" x="66" y="412"/><use href="#pine" x="1388" y="424"/><use href="#pine" x="1420" y="416"/></g>
+
+    <g class="mast" transform="translate(500 248)"><use href="#mast"/></g>
+    <g class="mast" transform="translate(936 180)"><use href="#mast"/></g>
+    <g fill="none" class="rings"><circle cx="500" cy="166" r="20"/><circle cx="500" cy="166" r="34"/><circle class="b" cx="936" cy="98" r="20"/><circle class="b" cx="936" cy="98" r="34"/></g>
+
+    <path class="hop" d="M233 420 Q350 200 500 166 Q720 60 936 98 Q1090 150 1163 330"/>
+    <circle class="packet" r="8"/>
+
+    <path fill="url(#r4)" d="M0 500 C100 440 190 456 290 486 S470 580 640 560 S900 496 1040 506 S1300 520 1440 482 V640 H0Z"/>
+    <g fill="#083f37"><use href="#pine" x="0" y="0" transform="translate(945 520) scale(1.5)"/><use href="#pine" transform="translate(994 524) scale(1.15)"/><use href="#pine" transform="translate(1398 512) scale(1.8)"/><use href="#pine" transform="translate(1352 520) scale(1.25)"/><use href="#pine" transform="translate(66 494) scale(1.3)"/><use href="#pine" transform="translate(104 484) scale(1)"/></g>
+
+    <!-- Sam -->
+    <g class="sam"><g transform="translate(214 466)">
+      <path d="M-11 0 L-5 -24 H6 L11 0 H4 L1 -15 L-4 0Z" fill="#06302a"/><path d="M-9 -23 Q-10 -48 1 -49 Q11 -48 9 -23Z" fill="#ff8a4c"/><path d="M-9 -45 h-7 q-5 11 0 20 h7z" fill="#06302a"/><circle cx="2" cy="-57" r="8" fill="#e8b48c"/><path d="M-7 -59 q3 -9 11 -7 q6 1 6 6 l4 1.5 v2z" fill="#06302a"/>
+      <path d="M7 -42 L19 -34 L18 -46" fill="none" stroke="#ff8a4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="14" y="-57" width="8" height="14" rx="1.5" fill="#06302a"/><path d="M20 -57 v-12" stroke="#06302a" stroke-width="2"/></g><text x="214" y="492" text-anchor="middle">Sam</text>
     </g>
-    <g class="rings">
-      <circle cx="340" cy="210" r="11"/><circle cx="520" cy="160" r="11"/><circle cx="300" cy="520" r="11"/>
-      <circle cx="1210" cy="260" r="11"/><circle cx="1300" cy="420" r="11"/><circle cx="1180" cy="560" r="11"/>
+
+    <!-- The den -->
+    <ellipse cx="1180" cy="450" rx="230" ry="120" fill="url(#glow)"/>
+    <g>
+      <path d="M1163 372 V318" stroke="#06302a" stroke-width="4"/><path d="M1155 330 H1171 M1157 340 H1169" stroke="#06302a" stroke-width="2.5"/>
+      <path d="M1262 402 v-44 h22 v60z" fill="#5a3426"/>
+      <path d="M1078 420 H1290 V530 H1078Z" fill="#7a4934"/><path d="M1078 440H1290M1078 458H1290M1078 476H1290M1078 494H1290M1078 512H1290" stroke="#643a29" stroke-width="2.5"/>
+      <path d="M1078 420 H1290 V432 H1078Z" fill="#4d2c20"/>
+      <path d="M1058 426 L1118 366 H1254 L1310 426Z" fill="#06302a"/><path d="M1118 366 H1254 L1259 371 H1113Z" fill="#1d7a6b"/>
+      <rect x="1102" y="446" width="112" height="62" rx="2" fill="#ffd27a"/><rect x="1102" y="446" width="112" height="62" rx="2" fill="none" stroke="#4d2c20" stroke-width="5"/>
+      <!-- the desk inside -->
+      <path d="M1105 496 H1211 V506 H1105Z" fill="#8a5636"/><rect x="1146" y="460" width="50" height="32" rx="2.5" fill="#17181b"/><path d="M1146 462.5 a2.5 2.5 0 0 1 2.5 -2.5 H1159 V492 H1148.5 a2.5 2.5 0 0 1 -2.5 -2.5Z" fill="#2b2d33"/><path d="M1164 467h17M1164 473h25M1164 479h14" stroke="#7fd6c7" stroke-width="2.6"/><path d="M1167 492h8v4h-8z" fill="#17181b"/>
+      <circle cx="1127" cy="474" r="7" fill="#3a2219"/><path d="M1115 497 q0 -15 12 -15 t12 15z" fill="#0f7b6c"/><rect x="1200" y="484" width="6" height="12" rx="1" fill="#17181b"/><path d="M1204 484v-9" stroke="#17181b" stroke-width="1.6"/>
+      <path d="M1232 446 H1268 V530 H1232Z" fill="#0f7b6c"/><circle cx="1261" cy="490" r="2.5" fill="#ffd27a"/>
+      <path d="M1068 530 H1300 V538 H1068Z" fill="#4d2c20"/><path d="M1098 538 L1050 580 H1236 L1216 538Z" fill="#ffc766" opacity=".16"/>
     </g>
-    <g class="nodes">
-      <circle cx="60" cy="120" r="3"/><circle cx="230" cy="70" r="3"/><circle cx="340" cy="210" r="4"/><circle cx="180" cy="300" r="3"/>
-      <circle cx="420" cy="40" r="3"/><circle cx="520" cy="160" r="4"/><circle cx="640" cy="90" r="3"/><circle cx="120" cy="470" r="3"/>
-      <circle cx="300" cy="520" r="4"/><circle cx="470" cy="610" r="3"/><circle cx="560" cy="470" r="3"/><circle cx="60" cy="640" r="3"/>
-      <circle cx="420" cy="740" r="3"/><circle cx="1060" cy="80" r="3"/><circle cx="1190" cy="40" r="3"/><circle cx="1320" cy="150" r="3"/>
-      <circle cx="1210" cy="260" r="4"/><circle cx="1420" cy="260" r="3"/><circle cx="1300" cy="420" r="4"/><circle cx="1420" cy="380" r="3"/>
-      <circle cx="1180" cy="560" r="4"/><circle cx="1360" cy="640" r="3"/><circle cx="1050" cy="690" r="3"/><circle cx="1100" cy="380" r="3"/>
+    <path fill="#07332d" d="M0 590 C180 556 300 600 520 600 S920 560 1130 572 S1350 584 1440 566 V640 H0Z"/>
+
+    <g class="names">
+      <text x="500" y="278" text-anchor="middle">Mesa Top</text><text x="936" y="212" text-anchor="middle">Ridge repeater</text><text x="1184" y="566" text-anchor="middle" class="lt">Your place</text>
     </g>
+    <g class="bubble"><path d="M262 330 h248 a12 12 0 0 1 12 12 v44 a12 12 0 0 1 -12 12 h-236 l-22 20 v-76 a12 12 0 0 1 10 -12z"/><text x="272" y="358">Anyone hearing the new</text><text x="272" y="381">repeater on the ridge?</text></g>
   </svg>
+</header>
 
-  <header class="top wrap">
-    <a class="brand" href="/" aria-label="MeshDen home">
-      <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
-      <span>MeshDen</span>
-    </a>
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#radio">Repeaters</a>
-      <a href="#start">Get started</a>
-      <a class="button small" href="#download">Download</a>
-    </nav>
-  </header>
+<main>
+  <section class="arrive" id="app"><div class="in">
+    <div class="two"><h2>Two hops later, it’s on your desk</h2><p>Leave MeshDen open while you do other things. New messages, mentions and unread counts work as they do in any chat app. Your radio stays connected over Bluetooth, USB or Wi-Fi, and if it drops out, MeshDen reconnects by itself.</p></div>
+    <img src="/pics/app.webp" width="2200" height="1375" alt="MeshDen with the Public channel open: Sam's question about the new repeater, the replies, and the list of repeaters and people on the mesh.">
+  </div></section>
 
-  <main>
-    <section class="hero wrap">
-      <div class="pitch">
-        <p class="eyebrow">The desktop app for MeshCore</p>
-        <h1>Your mesh radio, right on your&nbsp;desktop.</h1>
-        <p class="lede">On the road, use your phone. At home, leave MeshDen open on your desktop: a simple chat app with everything you expect, plus the tools to look after your repeaters and your companion. The radios carry every message. No internet or account needed.</p>
-        <div class="ctas">
-          <a class="button" href="#download">Download for Windows or Mac</a>
-          <a class="button ghost" href="#features">See what it does</a>
-        </div>
-      </div>
+  <section class="heard"><div class="in split">
+    <div><h2>“Did that go out?”</h2><p>On a mesh you never quite know. When a repeater passes your post on, your radio can often hear it do so. MeshDen counts those and shows the number beside your message, so you’re not left guessing.</p></div>
+    <img src="/pics/heard.webp" loading="lazy" decoding="async" width="900" height="212" alt="A message you sent, marked: heard 6 repeats.">
+  </div></section>
 
-      <!-- An illustration of the app, drawn in HTML. -->
-      <figure class="app" aria-label="MeshDen showing a channel conversation">
-        <div class="titlebar"><span></span><span></span><span></span><b>MeshDen</b></div>
-        <div class="appbody">
-          <aside class="side">
-            <div class="radio">
-              <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
-              <span>Hilltop</span><i class="dot"></i>
-            </div>
-            <p class="group">Channels</p>
-            <p class="ch on"># public</p>
-            <p class="ch"># hiking <em>3</em></p>
-            <p class="ch"># emergency</p>
-            <p class="group">Direct messages</p>
-            <p class="ch">Sam K</p>
-            <p class="ch">Priya <em>1</em></p>
-            <p class="group">Repeaters</p>
-            <p class="ch">Ridge repeater</p>
-          </aside>
-          <div class="chat">
-            <p class="chathead"># public <span>Everyone in range of the mesh</span></p>
-            <div class="msg">
-              <i class="av" style="--h: 25">S</i>
-              <div><p class="who">Sam K <time>7:42 PM</time></p><p>Anyone hearing the new repeater on the ridge?</p></div>
-            </div>
-            <div class="msg">
-              <i class="av" style="--h: 280">P</i>
-              <div><p class="who">Priya <time>7:43 PM</time></p><p>Loud and clear from downtown, 3 hops 👍</p></div>
-            </div>
-            <div class="msg">
-              <i class="av" style="--h: 170">H</i>
-              <div>
-                <p class="who">Hilltop <time>7:45 PM</time></p>
-                <p><span class="mention">@Priya</span> nice, that closes the gap to the valley</p>
-                <p class="heard">✓ Heard by 6 repeaters</p>
-              </div>
-            </div>
-            <div class="composer">Message #public <span>116 left</span></div>
-          </div>
-        </div>
-      </figure>
-    </section>
+  <section class="missed"><div class="in split flip">
+    <img src="/pics/search.webp" loading="lazy" decoding="async" width="1260" height="570" alt="Searching the history for “trail” finds messages from several channels and people.">
+    <div><h2>“What did I miss?”</h2><p>Your radio holds on to new messages while MeshDen is closed, as many as it has room for, and hands them over when you’re back. Everything is kept on your computer, so you can find what someone said about that trail last month.</p><p>Room servers work too: log in and catch up.</p></div>
+  </div></section>
 
-    <section id="features" class="features wrap">
-      <h2>Everything you expect from a&nbsp;chat&nbsp;app</h2>
-      <div class="row">
-        <div class="say">
-          <h3>Channels and direct messages</h3>
-          <p>Public, hashtag and private channels and your contacts, side by side, with replies, mentions, emoji and unread counts. You can see your post got out: MeshDen counts the repeaters that pass it on.</p>
-        </div>
-        <figure class="shot"><img src="/shots/public.webp" alt="A channel in MeshDen: messages from people on the mesh, and how many repeaters heard your post" width="1600" height="1000" decoding="async"></figure>
-      </div>
-      <div class="row flip">
-        <div class="say">
-          <h3>A map of the mesh</h3>
-          <p>Every node that shares its position, and the links between repeaters, so you can see how your messages get around.</p>
-        </div>
-        <figure class="shot"><img src="/shots/map.webp" alt="The map: repeaters, companions and room servers, with the links between repeaters" width="1600" height="1000" decoding="async"></figure>
-      </div>
-      <div class="grid">
-        <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>
-          <h3>History you can search</h3>
-          <p>Every message is kept on your computer and indexed, so you can find what someone said last week, even after the radio has forgotten it.</p>
-        </article>
-        <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H9l-5 4z"/></svg>
-          <h3>Room servers</h3>
-          <p>Log in to room servers and catch up on what you missed while you were out.</p>
-        </article>
-        <article>
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10-5 4V3l5 4L7 17"/></svg>
-          <h3>Connects your way</h3>
-          <p>Plug your companion in by USB at home, or use Bluetooth or Wi-Fi. MeshDen remembers it and reconnects when it's back in range.</p>
-        </article>
-      </div>
-    </section>
+  <section class="ridge" id="repeaters"><div class="in">
+    <div class="two"><h2>“Is the ridge repeater all right?”</h2><p>Check from your chair before you hike up there. MeshDen can read a repeater’s battery, noise and neighbours every 15 minutes and chart them, so you can spot a failing battery before the repeater goes quiet. There’s a console for changing its settings, too.</p></div>
+    <img src="/pics/log.webp" loading="lazy" decoding="async" width="1552" height="404" alt="A day of readings from the ridge repeater: the battery runs down overnight and charges by day, and the noise floor jumps for a while in the afternoon.">
+    <p class="cap">A day on a solar repeater: down through the night, back up with the sun. The noise jumped for a couple of hours in the afternoon.</p>
+  </div></section>
 
-    <section id="radio" class="care wrap">
-      <h2>Look after your repeaters and your&nbsp;companion</h2>
-      <p class="sub">The jobs that are fiddly on a phone are easy at a desk.</p>
-      <div class="row">
-        <div class="say">
-          <h3>Manage your repeaters</h3>
-          <p>Log in once; MeshDen keeps the password in your system's keychain.</p>
-          <ul>
-            <li>Status and neighbours at a glance</li>
-            <li>Send remote commands</li>
-            <li>A logger that charts battery and noise over time</li>
-          </ul>
-        </div>
-        <figure class="shot"><img src="/shots/repeater.webp" alt="A repeater's status: battery, uptime, noise floor, packets and the repeaters it hears" width="1600" height="1000" loading="lazy" decoding="async"></figure>
-      </div>
-      <div class="row flip">
-        <div class="say">
-          <h3>Manage your companion</h3>
-          <p>Everything about your radio in one panel.</p>
-          <ul>
-            <li>Battery, contacts used and channel slots</li>
-            <li>Adverts and how far they reached</li>
-            <li>Transmit power and location</li>
-          </ul>
-        </div>
-        <figure class="shot"><img src="/shots/companion.webp" alt="The companion panel: battery, contacts, channels, storage and how far your last advert reached" width="1600" height="1000" loading="lazy" decoding="async"></figure>
-      </div>
-    </section>
+  <section class="map"><div class="in"><div><h2>“Who’s out there?”</h2><p>Everyone who shares a position, and which repeaters hear each other directly.</p></div></div>
+    <img src="/pics/map.webp" loading="lazy" decoding="async" width="2040" height="1400" alt="A dark map with repeaters, people, a room server and a sensor, and lines from the ridge repeater to the ones it hears."><small>Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></small></section>
 
-    <section class="themes wrap">
-      <h2>Make it yours</h2>
-      <p class="sub">Dark or light, or a theme: Terminal, Paper, High contrast, Night vision for the field, or your own. Themes are a folder of colours and fonts you can share.</p>
-      <div class="thumbs">
-        <figure><div class="frame"><img src="/shots/light.webp" alt="MeshDen in light mode" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Light</figcaption></figure>
-        <figure><div class="frame"><img src="/shots/terminal.webp" alt="MeshDen with the Terminal theme" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Terminal</figcaption></figure>
-        <figure><div class="frame"><img src="/shots/paper.webp" alt="MeshDen with the Paper theme" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Paper</figcaption></figure>
-        <figure><div class="frame"><img src="/shots/nightvision.webp" alt="MeshDen with the Night vision theme" width="960" height="600" loading="lazy" decoding="async"></div><figcaption>Night vision</figcaption></figure>
-      </div>
-      <p class="note">The names, places and messages in these pictures are made up.</p>
-    </section>
+  <section class="looks"><div class="in">
+    <div class="two"><h2>Easy on your eyes at noon or at midnight</h2><p>Light, dark, Terminal, Paper, High contrast, and a red Night vision theme for when you’re outside in the dark. Or make your own.</p></div>
+    <div class="slices" role="img" aria-label="One MeshDen window cut into four strips, each in a different theme: Light, Paper, Terminal and Night vision."><i style="background-image:url(/pics/light.webp)"></i><i style="background-image:url(/pics/paper.webp)"></i><i style="background-image:url(/pics/terminal.webp)"></i><i style="background-image:url(/pics/night-vision.webp)"></i></div>
+    <p class="cap">The people, places and messages in these pictures are made up.</p>
+  </div></section>
 
-    <section class="private wrap">
-      <svg class="ico big" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-      <div>
-        <h2>Your messages stay yours</h2>
-        <p>No account, no cloud and no tracking. Your history lives on your own computer, channel keys are held in memory only, and saved repeater passwords go in your system's keychain. <a href="/privacy.html">How MeshDen handles your data</a></p>
-      </div>
-    </section>
+  <section class="own"><div class="in split">
+    <h2>There’s no MeshDen server</h2>
+    <div><p>So there’s no account to make, and nobody to hand your messages to. Your history is a file on your computer. Saved repeater passwords go in your system’s keychain.</p><p>MeshDen goes online for two things: checking GitHub for updates, and loading map pictures from OpenStreetMap. <a href="/privacy.html">The full list</a></p></div>
+  </div></section>
 
-    <section id="start" class="start wrap">
-      <h2>Get started</h2>
-      <ol>
-        <li><b>Get a companion radio.</b> Any MeshCore device running companion firmware, over Bluetooth, USB or Wi-Fi.</li>
-        <li><b>Install MeshDen</b> on Windows or macOS.</li>
-        <li><b>Connect.</b> Your channels and contacts appear. Leave it running and it's there whenever you're home.</li>
-      </ol>
-    </section>
+  <section class="download" id="download"><div class="in">
+    <div class="two"><h2>Get MeshDen</h2><p>Free, and still in testing. You’ll need a MeshCore radio running companion firmware. The installers aren’t signed yet, so Windows and macOS will ask you to confirm the first time; the release notes show how.</p></div>
+    <div class="dl"><a href="https://github.com/meshden/meshden-releases/releases/latest"><b>Windows</b>Windows 11, 64-bit</a><a href="https://github.com/meshden/meshden-releases/releases/latest"><b>Mac</b>macOS 13 or later, Apple Silicon or Intel</a></div>
+    <p class="help">Stuck, or found a bug? <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a></p>
+  </div></section>
+</main>
 
-    <section id="download" class="download wrap">
-      <h2>Download</h2>
-      <p class="note">MeshDen is in testing. The builds aren't signed yet, so Windows and macOS ask you to confirm the first time you open it; the release notes show how.</p>
-      <div class="platforms">
-        <a class="platform" href="https://github.com/meshden/meshden-releases/releases/latest">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.5 4.4L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
-          <span><b>Windows</b><small>Windows 11, x64</small></span>
-        </a>
-        <a class="platform" href="https://github.com/meshden/meshden-releases/releases/latest">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.9-.9-3.1-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3.1.7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
-          <span><b>macOS</b><small>macOS 13 or later, Apple Silicon and Intel</small></span>
-        </a>
-      </div>
-    </section>
-  </main>
+<footer><div class="in">
+  <p>MeshDen is an independent app for <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a> radios. It isn’t made by, or affiliated with, the MeshCore project.</p>
+  <a class="venture" href="https://32boroughs.com"><img src="/brand/32boroughs-mark-white.svg" alt="" width="28" height="28">A 32 Boroughs Venture</a>
+  <p><a href="/privacy.html">Privacy</a> · © 2026 MeshDen</p>
+</div></footer>
 
-  <footer class="foot wrap">
-    <p class="brand small">
-      <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#mark"/></svg>
-      <span>MeshDen</span>
-    </p>
-    <p>MeshDen is an independent app for <a href="https://github.com/meshcore-dev/MeshCore">MeshCore</a> radios. It isn't made by, or affiliated with, the MeshCore project.</p>
-    <a class="venture" href="https://32boroughs.com" target="_blank" rel="noopener">
-      <picture>
-        <source srcset="brand/32boroughs-mark-white.svg" media="(prefers-color-scheme: dark)" />
-        <img src="brand/32boroughs-mark.svg" alt="" width="28" height="28" />
-      </picture>
-      A 32 Boroughs Venture
-    </a>
-    <p><a href="/privacy.html">Privacy</a> · <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a> · © 2026 MeshDen</p>
-  </footer>
-
-  <!-- The Hop bubble mark, on its Signal teal tile. -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="mark" viewBox="0 0 48 48">
-      <rect width="48" height="48" rx="11" fill="#0f7b6c"/>
-      <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 7 H36 A7 7 0 0 1 43 14 V29 A7 7 0 0 1 36 36 H22 L13 43 V36 H12 A7 7 0 0 1 5 29 V14 A7 7 0 0 1 12 7 Z" stroke-width="3.4"/>
-        <path d="M14 28 L20 18.5 L28 28 L34 18.5" stroke-width="2.2"/>
-        <circle cx="20" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/>
-        <circle cx="34" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/>
-      </g>
-      <g fill="#fff"><circle cx="14" cy="28" r="3"/><circle cx="20" cy="18.5" r="3.4"/><circle cx="28" cy="28" r="3"/><circle cx="34" cy="18.5" r="3.4"/></g>
-    </symbol>
-  </svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#0f7b6c"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7 H36 A7 7 0 0 1 43 14 V29 A7 7 0 0 1 36 36 H22 L13 43 V36 H12 A7 7 0 0 1 5 29 V14 A7 7 0 0 1 12 7 Z" stroke-width="3.4"/><path d="M14 28 L20 18.5 L28 28 L34 18.5" stroke-width="2.2"/><circle cx="20" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/><circle cx="34" cy="18.5" r="5.8" stroke-width="1.7" opacity="0.6"/></g><g fill="#fff"><circle cx="14" cy="28" r="3"/><circle cx="20" cy="18.5" r="3.4"/><circle cx="28" cy="28" r="3"/><circle cx="34" cy="18.5" r="3.4"/></g></symbol></svg>
 </body>
 </html>
