@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MeshDen: a home base for your MeshCore radio</title>
-  <meta name="description" content="MeshDen is a desktop app for MeshCore radios: channels, direct messages, a history you can search, a map of the mesh, and tools to look after your repeaters. For Windows and macOS.">
+  <meta name="description" content="MeshDen is a desktop app for MeshCore radios: channels, direct messages, a history you can search, a map of the mesh, and tools to look after your repeaters. For Windows, macOS and Linux.">
   <meta name="theme-color" content="#a9dcd2">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://meshden.io/">
   <meta property="og:title" content="MeshDen: a home base for your MeshCore radio">
-  <meta property="og:description" content="Your mesh on your computer: channels, direct messages, a history you can search, and an eye on your repeaters. For Windows and macOS.">
+  <meta property="og:description" content="Your mesh on your computer: channels, direct messages, a history you can search, and an eye on your repeaters. For Windows, macOS and Linux.">
   <meta property="og:image" content="https://meshden.io/og.png?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
   <link rel="canonical" href="https://meshden.io/">
   <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/site.css?v=2">
+  <link rel="stylesheet" href="/site.css?v=3">
   <script src="/stats.js?v=2" defer></script>
   <script type="application/ld+json">
     {
@@ -30,7 +30,7 @@
       "name": "MeshDen",
       "url": "https://meshden.io",
       "applicationCategory": "CommunicationApplication",
-      "operatingSystem": "Windows 11, macOS 13 or later",
+      "operatingSystem": "Windows 11, macOS 13 or later, Linux",
       "description": "A desktop app for MeshCore companion radios: channels and direct messages, searchable history, room servers and repeater admin.",
       "publisher": {
         "@type": "Organization",
@@ -50,7 +50,7 @@
   <div class="in pitch" id="top">
     <h1>A home base for your MeshCore radio</h1>
     <p>MeshDen puts your mesh on your computer: channels, direct messages, a history you can search, and an eye on your repeaters. Messages travel by radio, so it works with the internet off.</p>
-    <a class="btn" href="#download">Download for Windows or Mac</a>
+    <a class="btn" href="#download">Download for Windows, Mac or Linux</a>
   </div>
 
   <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Evening hills. Sam, on a trail, sends a message by radio. It hops to a repeater on Mesa Top, then to the ridge repeater, then down to a cabin with its lights on.">
@@ -147,15 +147,18 @@
   </div></section>
 
   <section class="download" id="download"><div class="in">
-    <div class="two"><h2>Get MeshDen</h2><p>Free, and still in testing. You’ll need a MeshCore radio running companion firmware.<span class="oncomputer"> The installers aren’t signed yet, so Windows and macOS will ask you to confirm the first time. The steps are below.</span></p></div>
+    <div class="two"><h2>Get MeshDen</h2><p>Free, and still in testing. You’ll need a MeshCore radio running companion firmware.<span class="oncomputer"> The Windows and Mac installers aren’t signed yet, so both will ask you to confirm the first time. The steps are below.</span></p></div>
     <!-- Phones can't install it, and GitHub's phone app would ask them to sign in. -->
     <script>if (/iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.documentElement.className = "phone";</script>
-    <p class="onphone">MeshDen runs on Windows and Mac computers, not phones. Open <b>meshden.io</b> on your computer to download it, or <a href="mailto:?subject=MeshDen&amp;body=https%3A%2F%2Fmeshden.io%2F%23download">email yourself the link</a>.</p>
+    <p class="onphone">MeshDen runs on Windows, Mac and Linux computers, not phones. Open <b>meshden.io</b> on your computer to download it, or <a href="mailto:?subject=MeshDen&amp;body=https%3A%2F%2Fmeshden.io%2F%23download">email yourself the link</a>.</p>
     <div class="dl">
       <div><a data-download="windows" href="https://github.com/meshden/meshden-releases/releases/latest/download/MeshDen-Setup.exe"><b>Windows</b>Windows 11, 64-bit</a>
         <ol><li>Open the file you downloaded. If Windows says it protected your PC, choose <b>More info</b>, then <b>Run anyway</b>.</li><li>For Bluetooth, pair your radio in Windows’ own Bluetooth settings first, with its PIN. MeshDen then finds it.</li></ol></div>
       <div><a data-download="mac" href="https://github.com/meshden/meshden-releases/releases/latest/download/MeshDen.dmg"><b>Mac</b>macOS 13 or later, Apple Silicon or Intel</a>
         <ol><li>Open the file and drag MeshDen to Applications.</li><li>Open MeshDen. macOS refuses the first time: go to <b>System Settings › Privacy &amp; Security</b>, scroll down and choose <b>Open Anyway</b>.</li><li>Allow Bluetooth when asked.</li></ol></div>
+      <div><a data-download="linux-deb" href="https://github.com/meshden/meshden-releases/releases/latest/download/MeshDen.deb"><b>Linux</b>Ubuntu, Debian or Mint, 64-bit</a>
+        <ol><li>Open a terminal in your Downloads folder and run <code>sudo apt install ./MeshDen.deb</code></li><li>For Bluetooth, choose your radio in MeshDen and type its PIN when asked.</li></ol>
+        <p>Needs Ubuntu 22.04, Debian 12, Mint 21 or later. On another Linux, get the <a data-download="linux-appimage" href="https://github.com/meshden/meshden-releases/releases/latest/download/MeshDen.AppImage">AppImage</a>, make it executable and open it.</p></div>
     </div>
     <p class="help"><span class="oncomputer">What’s new, other versions and more help installing: <a href="https://github.com/meshden/meshden-releases/releases/latest">release notes</a>. </span>Stuck, or found a bug? <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a></p>
   </div></section>

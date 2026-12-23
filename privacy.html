@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="canonical" href="https://meshden.io/privacy.html">
-  <link rel="stylesheet" href="/site.css?v=2">
+  <link rel="stylesheet" href="/site.css?v=3">
   <script src="/stats.js?v=2" defer></script>
 </head>
 <body>
@@ -56,13 +56,13 @@
 </header>
 
   <main class="prose">
-    <p class="updated">Last updated 23 December 2026. Covers MeshDen 0.3.2 and this website.</p>
+    <p class="updated">Last updated 23 December 2026. Covers MeshDen 0.4.0 and this website.</p>
 
     <h2>On your computer</h2>
     <ul>
       <li><strong>Your history.</strong> Messages, contacts, channels, repeater readings and your settings are kept in a database in your user folder. They stay there, unless you share them with your own other computers (see below). Delete MeshDen's folder and they're gone.</li>
       <li><strong>Channel keys</strong> are read from your radio when you connect and held in memory only. They're never written to disk.</li>
-      <li><strong>Repeater and room passwords</strong>, if you choose to save them, go in your system's keychain (Windows Credential Manager or the macOS Keychain), never in the database or the logs. Passwords and keys you type in a repeater's console are left out of the history too. Versions before 0.3.0 kept them; 0.3.2 removes those the first time it starts.</li>
+      <li><strong>Repeater and room passwords</strong>, if you choose to save them, go in your system's keychain (Windows Credential Manager, the macOS Keychain, or your Linux desktop's password store), never in the database or the logs. Passwords and keys you type in a repeater's console are left out of the history too. Versions before 0.3.0 kept them; 0.3.2 removes those the first time it starts.</li>
       <li><strong>Logs.</strong> MeshDen keeps a log of what it did, such as connecting and any errors, one file per day for the last 7 days, to help fix problems. Logs don't include message text, channel keys or passwords. If MeshDen crashes, it keeps a short crash report beside them.</li>
     </ul>
 
