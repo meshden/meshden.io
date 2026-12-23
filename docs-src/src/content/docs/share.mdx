@@ -1,0 +1,117 @@
+---
+title: Share one radio
+description: Use one MeshCore companion from several computers with MeshDen, at home or away over a VPN.
+---
+
+import { Tabs, TabItem, Steps, Aside } from "@astrojs/starlight/components";
+
+A companion radio talks to one computer at a time. With sharing, the computer that has it (the **host**) lets MeshDen on your other computers use it too. They see the same channels, messages and history, and each keeps its own unread counts and notification settings.
+
+<Aside>Sharing is experimental, and off until you turn it on. The connection between the computers is encrypted.</Aside>
+
+## Set it up at home
+
+Install the same version of MeshDen on both computers, and connect them to the same network.
+
+**On the host:**
+
+<Steps>
+
+1. Connect your radio as usual.
+
+2. Open **Settings › Sharing** and turn on **Share this companion**. If your system asks, allow MeshDen on private networks.
+
+3. Choose **Pair a computer**. A six-digit code appears. It works once, for five minutes.
+
+</Steps>
+
+![The Sharing page on a computer called Study-PC, showing a pairing code and two paired computers.](../../assets/share-host.png)
+
+**On the other computer:**
+
+<Steps>
+
+1. On the connect screen, choose **Another MeshDen**.
+
+2. Pick the host. If it isn't in the list, type the address its Sharing page shows.
+
+3. Type the code and choose **Pair and connect**.
+
+</Steps>
+
+![The connect screen with Another MeshDen chosen, the host Study-PC picked and a code typed in.](../../assets/share-join.png)
+
+Next time, the host is in that computer's saved list and needs no code.
+
+## Use it away from home
+
+Sharing isn't open to the internet, and shouldn't be. To reach your host from elsewhere, use a personal VPN: a private, encrypted link between your own devices.
+
+<Aside type="caution" title="Don't open a port on your router">MeshDen refuses connections from the public internet, so forwarding its port won't work.</Aside>
+
+There are two common kinds, and they need different addresses:
+
+| Your VPN | Address to type in MeshDen |
+| --- | --- |
+| **Joins your devices to each other**, such as Tailscale | The host's **VPN address**. With Tailscale it starts with `100.` |
+| **Connects you into your home network**, such as WireGuard on your router | The host's **home address**, as its Sharing page shows |
+
+### Set it up with Tailscale
+
+<Steps>
+
+1. Install [Tailscale](https://tailscale.com/download) on both computers and sign in to the same account.
+
+2. On the host, open Tailscale and note this computer's address. It starts with `100.`
+
+3. On the host, open **Settings › Sharing** and choose **Pair a computer**.
+
+4. On the other computer, choose **Another MeshDen**. Type the `100.` address instead of picking the host from the list. Leave the port as it is, unless you changed it on the host.
+
+5. Type the code and choose **Pair and connect**.
+
+</Steps>
+
+Do this **before you leave home**, as you need the code from the host's screen. Then try it from another network, such as your phone's hotspot.
+
+<Aside type="caution" title="Already paired at home?">
+MeshDen remembers one address for each host. If you paired by picking the host from the list, it remembers the home address, which a VPN like Tailscale doesn't reach from elsewhere. Pair again with the `100.` address.
+
+Then leave the VPN on at home too. If MeshDen can't reach the `100.` address but finds the host on your home network, it remembers the home address again.
+</Aside>
+
+Tailscale signs devices out after a while unless you tell it not to. For the host, turn off **key expiry** in Tailscale's admin page, so it doesn't drop off while you're away.
+
+### Set it up with a VPN into your home network
+
+Connect the VPN, then pair as you would at home, typing the host's home address. The same address works at home and away. Give the host a fixed address in your router's settings so it doesn't change.
+
+MeshDen accepts private addresses: those that start with `10.`, `192.168.`, `172.16.` to `172.31.`, or `100.64.` to `100.127.` It doesn't accept IPv6 addresses.
+
+## Keep the host available
+
+- **Keep it on and awake.** A sleeping computer shares nothing, so turn off automatic sleep on the host.
+- **Keep MeshDen running.** Closing its window is fine while **Settings › Connection › Keep running in the tray** is on. On Linux it's off at first.
+- **Let it start by itself.** Turn on **Connect when MeshDen starts** on the same page. MeshDen doesn't open by itself when the computer starts, so open it after a restart.
+
+If the host loses the radio, it reconnects by itself, and the other computers carry on once it's back.
+
+## What other computers can do
+
+Every paired computer can **read and send messages as you**, so pair only computers you trust. Two more permissions are off until you turn them on for a computer, on the host's Sharing page:
+
+| Permission | Lets that computer |
+| --- | --- |
+| **Manage the companion** | Change its settings, channels and their keys and regions, adverts and contacts |
+| **Repeater admin** | See your repeaters' status, use their console and log them. It uses the logins saved on the host; the passwords stay there |
+
+Ignored people and filtered words are one list for all the computers.
+
+## Stop sharing
+
+- **One computer:** on the host's Sharing page, choose **Remove** beside it, then **Remove?** to confirm. Its access ends at once.
+- **All of them:** turn off **Share this companion**.
+
+If a paired computer is lost or stolen, remove it on the host.
+
+Something not working? See [Sharing in Fix a problem](/docs/fix/#sharing).

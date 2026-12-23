@@ -91,6 +91,44 @@ Your computer has no password store that MeshDen can use. Untick **Remember it**
 
 Regions need companion firmware 1.12 or later. Update the companion, or remove the region from the channel.
 
+## Sharing
+
+These show on the computer that uses another one's radio. The **host** is the computer with the radio. [Share one radio](/docs/share/) has the setup.
+
+### The host isn't in the list
+
+- On the host, check that **Settings › Sharing › Share this companion** is on.
+- Choose **Look again**, or type the address its Sharing page shows.
+- Guest Wi-Fi often keeps computers apart. Use the main network.
+- Over a VPN, the list usually stays empty. [Type the address](/docs/share/#use-it-away-from-home) instead.
+
+### "Couldn't reach the other MeshDen"
+
+- Check that the host is on, awake and running MeshDen.
+- **Windows host:** set the network to **Private**. Then check that MeshDen is allowed in **Windows Security › Firewall & network protection › Allow an app through firewall**.
+- **Mac:** on either computer, check that MeshDen is on in **System Settings › Privacy & Security › Local Network**.
+- **Away from home:** check that the VPN is on at both ends, and that you [paired with the right address](/docs/share/#use-it-away-from-home).
+
+### "That code isn't right"
+
+Check the code on the host. After five wrong tries the host cancels it, so choose **Pair a computer** there for a new one.
+
+### "The two MeshDens are different versions"
+
+Update MeshDen on the computer the message names.
+
+### "This computer isn't paired with the host"
+
+It was removed on the host. Pair it again with a new code.
+
+### "Has a different certificate from the one this computer paired with"
+
+If you reinstalled MeshDen or its system on the host, pair again. If you didn't, another computer may be answering at that address, so don't pair until you know which one.
+
+### "Waiting for a companion"
+
+You've reached the host, but its radio isn't connected. This computer carries on as soon as it is.
+
 ## The app
 
 ### MeshDen won't open for the first time
