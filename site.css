@@ -81,6 +81,13 @@ section { padding-block: clamp(56px, 8vw, 116px); }
 .dl a { background: #fff; color: var(--ink); text-decoration: none; padding: 26px 28px; border-radius: 12px; }
 .dl a:hover { background: var(--lamp); }
 .dl b { display: block; font-size: clamp(26px, 3vw, 38px); margin-bottom: 8px; }
+.dl a { display: block; }
+.dl ol { margin: 18px 0 0; padding-left: 1.4em; font-size: 16px; }
+.dl li { margin-bottom: 8px; }
+.dl li b, .onphone b { display: inline; font: inherit; font-weight: 600; letter-spacing: normal; }
+.onphone { display: none; margin-top: 28px; font-size: 19px; }
+.phone .onphone { display: block; }
+.phone .dl, .phone .oncomputer { display: none; }
 .help { margin-top: 24px; }
 
 footer { background: var(--deep); color: #b9d6cd; font-size: 15px; padding-block: 34px; }

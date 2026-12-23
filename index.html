@@ -147,9 +147,17 @@
   </div></section>
 
   <section class="download" id="download"><div class="in">
-    <div class="two"><h2>Get MeshDen</h2><p>Free, and still in testing. You’ll need a MeshCore radio running companion firmware. The installers aren’t signed yet, so Windows and macOS will ask you to confirm the first time; the release notes show how.</p></div>
-    <div class="dl"><a data-download="windows" href="https://github.com/meshden/meshden-releases/releases/latest"><b>Windows</b>Windows 11, 64-bit</a><a data-download="mac" href="https://github.com/meshden/meshden-releases/releases/latest"><b>Mac</b>macOS 13 or later, Apple Silicon or Intel</a></div>
-    <p class="help">Stuck, or found a bug? <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a></p>
+    <div class="two"><h2>Get MeshDen</h2><p>Free, and still in testing. You’ll need a MeshCore radio running companion firmware.<span class="oncomputer"> The installers aren’t signed yet, so Windows and macOS will ask you to confirm the first time. The steps are below.</span></p></div>
+    <!-- Phones can't install it, and GitHub's phone app would ask them to sign in. -->
+    <script>if (/iPhone|iPad|iPod|Android/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.documentElement.className = "phone";</script>
+    <p class="onphone">MeshDen runs on Windows and Mac computers, not phones. Open <b>meshden.io</b> on your computer to download it, or <a href="mailto:?subject=MeshDen&amp;body=https%3A%2F%2Fmeshden.io%2F%23download">email yourself the link</a>.</p>
+    <div class="dl">
+      <div><a data-download="windows" href="https://github.com/meshden/meshden-releases/releases/latest/download/MeshDen-Setup.exe"><b>Windows</b>Windows 11, 64-bit</a>
+        <ol><li>Open the file you downloaded. If Windows says it protected your PC, choose <b>More info</b>, then <b>Run anyway</b>.</li><li>For Bluetooth, pair your radio in Windows’ own Bluetooth settings first, with its PIN. MeshDen then finds it.</li></ol></div>
+      <div><a data-download="mac" href="https://github.com/meshden/meshden-releases/releases/latest/download/MeshDen.dmg"><b>Mac</b>macOS 13 or later, Apple Silicon or Intel</a>
+        <ol><li>Open the file and drag MeshDen to Applications.</li><li>Open MeshDen. macOS refuses the first time: go to <b>System Settings › Privacy &amp; Security</b>, scroll down and choose <b>Open Anyway</b>.</li><li>Allow Bluetooth when asked.</li></ol></div>
+    </div>
+    <p class="help"><span class="oncomputer">What’s new, other versions and more help installing: <a href="https://github.com/meshden/meshden-releases/releases/latest">release notes</a>. </span>Stuck, or found a bug? <a href="mailto:meshden@32boroughs.com">meshden@32boroughs.com</a></p>
   </div></section>
 </main>
 
