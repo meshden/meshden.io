@@ -13,6 +13,9 @@ GitHub Pages from this repo's `main` branch.
 - `og.png`: the link preview image.
 - `CNAME`: the custom domain.
 
+Cloudflare keeps `site.css` and `stats.js` for up to four hours. When you change
+one, raise its `?v=` number in both pages, so visitors get the new one at once.
+
 To preview locally: `python -m http.server` in this folder.
 
 MeshDen is an independent app for MeshCore radios. It isn't made by, or
