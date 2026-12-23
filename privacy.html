@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy · MeshDen</title>
-  <meta name="description" content="What MeshDen keeps on your computer, what it sends over the internet and your own network, and what goes out over the mesh.">
+  <meta name="description" content="What MeshDen keeps on your computer, what it sends over the internet and your own network, what goes out over the mesh, and what this website counts.">
   <meta name="theme-color" content="#a9dcd2">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="canonical" href="https://meshden.io/privacy.html">
   <link rel="stylesheet" href="/site.css">
+  <script src="/stats.js" defer></script>
 </head>
 <body>
 <header class="hero short">
@@ -19,7 +20,7 @@
   </nav>
   <div class="in pitch">
     <h1>Privacy</h1>
-    <p>MeshDen has no account, no cloud service and no tracking. We don’t collect anything about you or how you use it. This page lists everything the app keeps, everything it sends, and where.</p>
+    <p>The MeshDen app has no account, no cloud service and no tracking. We don’t collect anything about you or how you use it. This page lists everything the app keeps, everything it sends, and where. This website counts its visits, without cookies.</p>
   </div>
   <!-- The same cabin, with the curtains drawn. -->
   <svg class="scene" viewBox="0 260 1440 340" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
@@ -55,7 +56,7 @@
 </header>
 
   <main class="prose">
-    <p class="updated">Last updated 22 December 2026. Covers MeshDen 0.3.0, which adds sharing.</p>
+    <p class="updated">Last updated 23 December 2026. Covers MeshDen 0.3.0 and this website.</p>
 
     <h2>On your computer</h2>
     <ul>
@@ -87,6 +88,16 @@
       <li>Your name, and your location if you've turned location sharing on, go out in your radio's adverts. Anyone in range can hear them, and some people map them.</li>
       <li>Direct messages are encrypted between you and the other person.</li>
     </ul>
+
+    <h2>On this website</h2>
+    <p>This part is about meshden.io, not the app. We count visits to see whether people find the site and which downloads they choose. A service called <a href="https://posthog.com/privacy">PostHog</a> does the counting and keeps the results in the United States. For each visit it gets:</p>
+    <ul>
+      <li>the page you opened and when, the page that linked you here, and the campaign name if the link had one</li>
+      <li>your browser, operating system, and whether you're on a phone, tablet or computer</li>
+      <li>whether you pressed a download link, and which one</li>
+    </ul>
+    <p>There are no cookies, nothing is stored in your browser, and we don't record what you do on the page. PostHog sees your IP address when your browser contacts it. It uses that and your browser's details to make a code that changes every day, so it can tell two visitors apart without knowing who they are, and doesn't keep the address with the visit.</p>
+    <p>If your browser sends Do Not Track or Global Privacy Control, you aren't counted at all. The site itself is served by GitHub Pages through Cloudflare, which see your IP address as any web host does.</p>
 
     <h2>When you report a problem</h2>
     <p>Settings &rsaquo; About &rsaquo; Report a problem copies a summary of your setup and recent log lines, with your user name, network addresses and computer names removed, and opens an email to us. Nothing is sent until you send that email yourself, and you can read and edit it first. We use what you send only to fix the problem, and we don't share it.</p>

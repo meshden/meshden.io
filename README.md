@@ -4,7 +4,9 @@ The website for [MeshDen](https://meshden.io), a desktop app that makes a
 MeshCore companion radio feel like a chat app. Two static pages, served by
 GitHub Pages from this repo's `main` branch.
 
-- `index.html`, `privacy.html`, `site.css`: the pages. No build step and no scripts.
+- `index.html`, `privacy.html`, `site.css`: the pages. No build step.
+- `stats.js`: counts visits and download clicks with PostHog, without cookies, and
+  only on meshden.io. `privacy.html` says what it sends: change both together.
 - `pics/`: close-ups of the app, taken in its demo mode. Everyone in them is made up.
 - `fonts/`: Inter and Space Grotesk, under the SIL Open Font License (see the
   licence files there).
