@@ -17,51 +17,59 @@ If you have a repeater's admin password, you can check on it and change its sett
 
 </Steps>
 
-You then have three tabs:
+You then have four tabs:
 
-- **Overview**: battery, uptime, traffic, and the other repeaters it hears.
+- **Overview**: battery, uptime, traffic, the other repeaters it hears, and its location.
+- **Settings**: its name, adverts, radio and passwords. New in MeshDen 0.5.0.
 - **Logging**: records its status on a schedule and draws charts.
 - **Console**: sends commands to the repeater and shows its replies.
 
 ## Put it on the map
 
-MeshDen doesn't have a form for this yet, so use the **Console** tab.
+This needs MeshDen 0.5.0 or later.
 
 <Steps>
 
-1. Find the location in decimal degrees, such as `40.0280` and `-105.2810`. West and south are negative.
+1. In **Overview**, find **Location** and choose **Set location**, or **Change** if it has one.
 
-2. Send these one at a time, with your own numbers. Wait for `OK` after each.
+2. Type the latitude and longitude, paste both at once, or choose **Pick on map**.
 
-   ```
-   set lat 40.0280
-   set lon -105.2810
-   ```
+3. Choose **Save**. If MeshDen offers to include the location in adverts, leave that ticked, or nobody will see it.
 
-3. Send `advert`. This tells the whole mesh, so once is enough.
+4. Choose **Send advert now**. This tells the whole mesh, so once is enough.
 
 </Steps>
 
-The repeater appears on the map once your radio hears that advert. If it doesn't, send `get advert.loc`. If the answer is `none`, the repeater leaves its location out: send `set advert.loc prefs`, then `advert` again.
+The map changes once your radio hears that advert. To take the repeater off the map, choose **Change**, then **Remove location**, and send an advert again.
 
 <Aside>Everyone who hears the advert can see the location. Use a rough one if the repeater is at your home.</Aside>
 
-## Change other settings
+## Change its settings
 
-These work in the console too. To see a setting before you change it, use `get` instead of `set`, as in `get name`.
+Open the **Settings** tab. MeshDen asks the repeater for each setting in turn, so they take a few seconds to appear.
 
-| To change | Send |
+Change one, then choose **Save** beside it. It says **Not saved yet** until you do, and **Saved** once the repeater confirms it.
+
+| Setting | Good to know |
 | --- | --- |
-| Its name | `set name Ridge repeater` |
-| Owner details others can look up | `set owner.info Your text` |
-| The guest password | `set guest.password` and the new password |
-| Whether it passes messages on | `set repeat on` or `set repeat off` |
-| Minutes between nearby adverts, 60 to 240 (0 for none) | `set advert.interval 120` |
-| Hours between adverts to the whole mesh, 3 to 168 (0 for none) | `set flood.advert.interval 24` |
+| **Name** | Others see the new name after its next advert. |
+| **Owner details** | Anyone on the mesh can ask for these, so only include what you're happy to share. |
+| **Pass messages on** | The repeater's main job. If it's off, the repeater still answers you. |
+| **Adverts to the whole mesh** | Every repeater passes these on, so once or twice a day is plenty. |
+| **Adverts to radios in range** | Only heard directly, and not passed on. |
+| **Flood limit** | The repeater doesn't pass on flooded messages that have already come this many hops. |
+| **Transmit power** | Applies at once. Stay within what its board and your local rules allow. |
+| **Radio settings** | Must match every radio around it. They apply after a reboot. |
+| **Admin password** | If you saved the old one in MeshDen, the new one replaces it. |
+| **Guest password** | Lets people see the repeater's status, and nothing more. |
 
-Older repeater firmware may not know all of these.
+Older repeater firmware doesn't have all of these. MeshDen says which ones are missing.
 
-<Aside type="caution">Take care with the radio settings and the admin password. If the repeater's frequency no longer matches yours, or the password is lost, you'll need to go to the repeater to fix it.</Aside>
+<Aside type="caution">Take care with the radio settings, transmit power and admin password. If the repeater can no longer reach you, or the password is lost, someone has to go to it to fix it. MeshDen asks before it makes these changes.</Aside>
+
+## Use the console
+
+The **Console** tab takes any command the repeater knows, including settings that aren't in the **Settings** tab. Use `get` to see a setting and `set` to change it, as in `get name` and `set name Ridge repeater`.
 
 ## No answer?
 
