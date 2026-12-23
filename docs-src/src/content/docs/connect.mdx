@@ -1,0 +1,132 @@
+---
+title: Connect your radio
+description: Connect a MeshCore companion radio to MeshDen over Bluetooth, USB or Wi-Fi.
+---
+
+import { Tabs, TabItem, Steps, Aside } from "@astrojs/starlight/components";
+
+MeshDen reaches the mesh through your **companion**: a MeshCore radio running companion firmware.
+
+## Which connection to use
+
+It depends on the companion firmware on your radio, not only on the ports it has. The usual builds speak one kind each, and you choose which when you install the firmware.
+
+| Firmware | In MeshDen, choose |
+| --- | --- |
+| Companion, Bluetooth | **Bluetooth** |
+| Companion, USB | **USB serial** |
+| Companion, Wi-Fi | **Wi-Fi** |
+
+A radio with Bluetooth firmware won't answer over USB, even though the cable charges it and a port shows up.
+
+<Aside type="tip" title="Disconnect your phone first">A companion usually talks to one app at a time. If the MeshCore phone app is connected to it, disconnect there before you start.</Aside>
+
+## Bluetooth
+
+You'll need the companion's PIN. If it has a screen, the PIN is on it, and can change each time the radio restarts. Without a screen, it's **123456** unless you've changed it.
+
+<Tabs syncKey="os">
+<TabItem label="Windows">
+
+Pair the companion in Windows first:
+
+<Steps>
+
+1. Open **Settings › Bluetooth & devices** and choose **Add device**, then **Bluetooth**.
+
+2. Choose your companion. Its name usually starts with **MeshCore-**.
+
+3. Type its PIN.
+
+</Steps>
+
+Then in MeshDen:
+
+<Steps>
+
+1. Choose **Bluetooth**, then **Scan**.
+
+2. Pick your companion from the list and choose **Connect**.
+
+</Steps>
+
+![MeshDen's connect screen with Bluetooth chosen and a companion called MeshCore-Hilltop picked.](../../assets/connect-windows.png)
+
+</TabItem>
+<TabItem label="Mac">
+
+<Steps>
+
+1. In MeshDen, choose **Bluetooth**, then **Scan**. If macOS asks whether MeshDen may use Bluetooth, choose **Allow**.
+
+2. Pick your companion from the list and choose **Connect**.
+
+3. When macOS asks for the PIN, type it.
+
+</Steps>
+
+You don't need to pair it in System Settings.
+
+</TabItem>
+<TabItem label="Linux">
+
+<Steps>
+
+1. In MeshDen, choose **Bluetooth**, then **Scan**.
+
+2. Pick your companion from the list and choose **Connect**.
+
+3. When MeshDen asks for the PIN, type it and choose **Pair and connect**.
+
+</Steps>
+
+![MeshDen asking for the PIN of a companion called MeshCore-Hilltop.](../../assets/connect-pin.png)
+
+You don't need to pair it in your system's settings. If you already did and it doesn't work, connect here anyway: when the companion turns the old pairing down, MeshDen asks for the PIN and replaces it. That can take up to a minute.
+
+</TabItem>
+</Tabs>
+
+The first connection can take several seconds if the companion has a lot of contacts.
+
+## USB
+
+<Steps>
+
+1. Plug the companion in with a cable that carries data. Some cables only charge.
+
+2. In MeshDen, choose **USB serial**. If the list is empty, choose **Refresh**.
+
+3. Pick the port and choose **Connect**.
+
+</Steps>
+
+| System | What the port looks like |
+| --- | --- |
+| Windows | `COM3`, or another number |
+| Mac | `/dev/cu.usbmodem…` |
+| Linux | `/dev/ttyACM0` or `/dev/ttyUSB0` |
+
+If there are several, unplug the radio, choose **Refresh** and see which one goes. On Linux, your account also needs [permission to use serial ports](/docs/install/).
+
+## Wi-Fi
+
+<Steps>
+
+1. Find the companion's address on your network, for example in your router's list of devices.
+
+2. In MeshDen, choose **Wi-Fi** and type the address. Leave the port at **5000** unless you've changed it on the companion.
+
+3. Choose **Connect**.
+
+</Steps>
+
+<Aside type="caution">A Wi-Fi link to the companion isn't encrypted. Anyone on the same network can read your messages, channel keys and repeater passwords, so use it only on a network you trust.</Aside>
+
+## Next time
+
+MeshDen remembers each companion, so you can pick it from the list when you start. To connect without choosing, turn on **Settings › Connection › Connect when MeshDen starts**. If the radio is off, MeshDen keeps trying.
+
+If the link drops while you're using MeshDen, it reconnects by itself. You can read your history meanwhile, but not send.
+
+To let the companion go, for example to use it with your phone, choose **Disconnect** (the plug at the bottom of the sidebar).

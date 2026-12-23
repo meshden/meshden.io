@@ -1,0 +1,123 @@
+---
+title: Install MeshDen
+description: Install, update or remove MeshDen on Windows, macOS and Linux.
+---
+
+import { Tabs, TabItem, Steps, Aside } from "@astrojs/starlight/components";
+
+Download MeshDen from [meshden.io](https://meshden.io/#download), then follow the steps for your computer.
+
+<Tabs syncKey="os">
+<TabItem label="Windows">
+
+You need Windows 11, 64-bit.
+
+<Steps>
+
+1. Open **MeshDen-Setup.exe**.
+
+2. If you see "Windows protected your PC", choose **More info**, then **Run anyway**.
+
+3. Follow the installer, then open MeshDen.
+
+</Steps>
+
+<Aside>Windows shows that warning because MeshDen's installer isn't signed yet. Only continue if you downloaded it from meshden.io or MeshDen's releases page on GitHub.</Aside>
+
+</TabItem>
+<TabItem label="Mac">
+
+You need macOS 13 or later. The same download works on Apple Silicon and Intel.
+
+<Steps>
+
+1. Open **MeshDen.dmg** and drag MeshDen to **Applications**.
+
+2. Open MeshDen. macOS refuses the first time.
+
+3. Go to **System Settings › Privacy & Security**, scroll down and choose **Open Anyway** next to MeshDen.
+
+4. When macOS asks about Bluetooth, choose **Allow**.
+
+</Steps>
+
+If macOS says MeshDen "is damaged and can't be opened", run this in Terminal, then open it again:
+
+```sh
+xattr -cr /Applications/MeshDen.app
+```
+
+<Aside>macOS does this because MeshDen isn't signed with an Apple certificate yet. Only continue if you downloaded it from meshden.io or MeshDen's releases page on GitHub.</Aside>
+
+</TabItem>
+<TabItem label="Linux">
+
+You need a 64-bit Intel or AMD computer. There's no version for Raspberry Pi yet.
+
+**Ubuntu 22.04, Debian 12, Linux Mint 21, or later:** download **MeshDen.deb**, open a terminal in your Downloads folder and run:
+
+```sh
+sudo apt install ./MeshDen.deb
+```
+
+**Other systems:** download **MeshDen.AppImage**, open a terminal in your Downloads folder and run:
+
+```sh
+chmod +x MeshDen.AppImage
+./MeshDen.AppImage
+```
+
+**To connect a radio by USB,** your account needs permission to use serial ports. On Ubuntu, Debian and Mint, run this once, then log out and back in:
+
+```sh
+sudo usermod -aG dialout $USER
+```
+
+</TabItem>
+</Tabs>
+
+Next: [connect your radio](/docs/connect/).
+
+## Update
+
+MeshDen looks for a new version when it starts and every six hours. When there is one, it shows **Update and restart** at the bottom of the sidebar. Nothing downloads until you choose that.
+
+To look right away, open **Settings › Updates** and choose **Check now**. You can turn the automatic check off there too.
+
+On Linux, the `.deb` asks for your computer's password to update. Your messages and settings stay as they are.
+
+## Remove
+
+<Tabs syncKey="os">
+<TabItem label="Windows">
+
+Go to **Settings › Apps › Installed apps**, find MeshDen and choose **Uninstall**. If you're asked whether to delete the app's data, that includes your message history.
+
+</TabItem>
+<TabItem label="Mac">
+
+Quit MeshDen, then drag it from **Applications** to the Trash.
+
+</TabItem>
+<TabItem label="Linux">
+
+```sh
+sudo apt remove mesh-den
+```
+
+If you use the AppImage, delete the file.
+
+</TabItem>
+</Tabs>
+
+### Your message history
+
+Your history is a file on your computer called `meshden.db`. To back it up, quit MeshDen first, then copy the whole folder:
+
+| System | Folder |
+| --- | --- |
+| Windows | `%APPDATA%\com.meshden.app` |
+| Mac | `~/Library/Application Support/com.meshden.app` |
+| Linux | `~/.local/share/com.meshden.app` |
+
+Saved repeater passwords aren't in that folder. They're in your system's keychain.

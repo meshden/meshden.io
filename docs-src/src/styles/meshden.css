@@ -1,0 +1,12 @@
+/* meshden.io's colours and fonts. The font files are the website's own. */
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(/fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url(/fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url(/fonts/space-grotesk-latin-700-normal.woff2) format("woff2"); }
+:root { --sl-font: Inter; --sl-color-accent-low: #0b3b34; --sl-color-accent: #0f7b6c; --sl-color-accent-high: #8fe0d2; }
+:root[data-theme="light"] { --sl-color-accent-low: #d9eee6; --sl-color-accent: #0f7b6c; --sl-color-accent-high: #0b574c; }
+h1, h2, h3, .site-title { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -.02em; }
+.site-title { color: var(--sl-color-white); }
+.sl-markdown-content img { border: 1px solid var(--sl-color-gray-5); border-radius: 10px; }
+/* Notes and tips in teal, rather than Starlight's blue and purple. */
+:root { --sl-color-blue-low: #0b3b34; --sl-color-blue: #2f9382; --sl-color-blue-high: #b9e8de; --sl-color-purple-low: #0b3b34; --sl-color-purple: #2f9382; --sl-color-purple-high: #b9e8de; }
+:root[data-theme="light"] { --sl-color-blue-low: #e4f3ee; --sl-color-blue: #0f7b6c; --sl-color-blue-high: #0b4a41; --sl-color-purple-low: #e4f3ee; --sl-color-purple: #0f7b6c; --sl-color-purple-high: #0b4a41; }
