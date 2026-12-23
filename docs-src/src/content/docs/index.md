@@ -10,6 +10,8 @@ New here? Do these in order:
 1. [Install MeshDen](/docs/install/) on Windows, a Mac or Linux.
 2. [Connect your radio](/docs/connect/) over Bluetooth, USB or Wi-Fi.
 
+Run a repeater? [Manage it](/docs/repeaters/) from MeshDen, and put it on the map.
+
 Have more than one computer? [Share one radio](/docs/share/) between them, at home or away.
 
 Something not working? [Fix a problem](/docs/fix/) lists the messages MeshDen shows and what to do about each.

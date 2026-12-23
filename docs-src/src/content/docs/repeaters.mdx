@@ -1,0 +1,68 @@
+---
+title: Manage a repeater
+description: Log in to your MeshCore repeater from MeshDen, put it on the map and change its settings.
+---
+
+import { Steps, Aside } from "@astrojs/starlight/components";
+
+If you have a repeater's admin password, you can check on it and change its settings over the mesh. You don't need to be near it, as long as your radio can reach it.
+
+## Log in
+
+<Steps>
+
+1. In **Contacts**, right-click the repeater and choose **Open repeater panel**.
+
+2. Type its admin password and choose **Log in**. Tick **Remember it in the system keychain** to log in without typing it next time.
+
+</Steps>
+
+You then have three tabs:
+
+- **Overview**: battery, uptime, traffic, and the other repeaters it hears.
+- **Logging**: records its status on a schedule and draws charts.
+- **Console**: sends commands to the repeater and shows its replies.
+
+## Put it on the map
+
+MeshDen doesn't have a form for this yet, so use the **Console** tab.
+
+<Steps>
+
+1. Find the location in decimal degrees, such as `40.0280` and `-105.2810`. West and south are negative.
+
+2. Send these one at a time, with your own numbers. Wait for `OK` after each.
+
+   ```
+   set lat 40.0280
+   set lon -105.2810
+   ```
+
+3. Send `advert`. This tells the whole mesh, so once is enough.
+
+</Steps>
+
+The repeater appears on the map once your radio hears that advert. If it doesn't, send `get advert.loc`. If the answer is `none`, the repeater leaves its location out: send `set advert.loc prefs`, then `advert` again.
+
+<Aside>Everyone who hears the advert can see the location. Use a rough one if the repeater is at your home.</Aside>
+
+## Change other settings
+
+These work in the console too. To see a setting before you change it, use `get` instead of `set`, as in `get name`.
+
+| To change | Send |
+| --- | --- |
+| Its name | `set name Ridge repeater` |
+| Owner details others can look up | `set owner.info Your text` |
+| The guest password | `set guest.password` and the new password |
+| Whether it passes messages on | `set repeat on` or `set repeat off` |
+| Minutes between nearby adverts, 60 to 240 (0 for none) | `set advert.interval 120` |
+| Hours between adverts to the whole mesh, 3 to 168 (0 for none) | `set flood.advert.interval 24` |
+
+Older repeater firmware may not know all of these.
+
+<Aside type="caution">Take care with the radio settings and the admin password. If the repeater's frequency no longer matches yours, or the password is lost, you'll need to go to the repeater to fix it.</Aside>
+
+## No answer?
+
+See ["No answer from" a repeater or room](/docs/fix/#no-answer-from-a-repeater-or-room).

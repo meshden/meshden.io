@@ -20,6 +20,7 @@ export default defineConfig({
         { label: "Welcome", link: "/" },
         { label: "Install MeshDen", slug: "install" },
         { label: "Connect your radio", slug: "connect" },
+        { label: "Manage a repeater", slug: "repeaters" },
         { label: "Share one radio", slug: "share" },
         { label: "Fix a problem", slug: "fix" },
         { label: "meshden.io", link: "https://meshden.io" },
