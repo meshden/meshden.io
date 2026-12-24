@@ -19,10 +19,12 @@ If you have a repeater's admin password, you can check on it and change its sett
 
 You then have four tabs:
 
-- **Overview**: battery, uptime, traffic, the other repeaters it hears, and its location.
+- **Overview**: battery, uptime, traffic, its clock, the other repeaters it hears, and its location.
 - **Settings**: its name, adverts, radio and passwords. New in MeshDen 0.5.0.
 - **Logging**: records its status on a schedule and draws charts.
 - **Console**: sends commands to the repeater and shows its replies.
+
+Opening these tabs sends nothing over the mesh. **Overview** shows the last status MeshDen has, with its age, until you choose **Refresh**. Under **Clock**, choose **Check** to see whether the repeater's time is right: if it's wrong, other radios ignore its adverts, and MeshDen offers **Sync clock**.
 
 ## Put it on the map
 
@@ -46,7 +48,12 @@ The map changes once your radio hears that advert. To take the repeater off the 
 
 ## Change its settings
 
-Open the **Settings** tab. MeshDen asks the repeater for each setting in turn, so they take a few seconds to appear.
+Open the **Settings** tab. Nothing is sent until you ask for it, because every question and answer is passed on by the repeaters in between.
+
+- **Read** beside a setting asks for just that one.
+- **Read all** asks for all eight, which sends at least 16 messages. **Stop** ends it early.
+
+MeshDen keeps the answers on your computer and shows how old each one is, such as **Read 3h ago**. Choose that to ask again, especially if someone else also manages the repeater. In MeshDen 0.5.0, opening the tab reads everything.
 
 Change one, then choose **Save** beside it. It says **Not saved yet** until you do, and **Saved** once the repeater confirms it.
 

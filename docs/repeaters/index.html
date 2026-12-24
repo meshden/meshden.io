@@ -71,11 +71,12 @@
 </ol>
 <p>You then have four tabs:</p>
 <ul>
-<li><strong>Overview</strong>: battery, uptime, traffic, the other repeaters it hears, and its location.</li>
+<li><strong>Overview</strong>: battery, uptime, traffic, its clock, the other repeaters it hears, and its location.</li>
 <li><strong>Settings</strong>: its name, adverts, radio and passwords. New in MeshDen 0.5.0.</li>
 <li><strong>Logging</strong>: records its status on a schedule and draws charts.</li>
 <li><strong>Console</strong>: sends commands to the repeater and shows its replies.</li>
 </ul>
+<p>Opening these tabs sends nothing over the mesh. <strong>Overview</strong> shows the last status MeshDen has, with its age, until you choose <strong>Refresh</strong>. Under <strong>Clock</strong>, choose <strong>Check</strong> to see whether the repeater’s time is right: if it’s wrong, other radios ignore its adverts, and MeshDen offers <strong>Sync clock</strong>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="put-it-on-the-map">Put it on the map</h2><a class="sl-anchor-link" href="#put-it-on-the-map"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Put it on the map”</span></a></div>
 <p>This needs MeshDen 0.5.0 or later.</p>
 <ol role="list" class="sl-steps">
@@ -95,7 +96,12 @@
 <p>The map changes once your radio hears that advert. To take the repeater off the map, choose <strong>Change</strong>, then <strong>Remove location</strong>, and send an advert again.</p>
 <aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg class="starlight-aside__icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"/></svg>Note</p><div class="starlight-aside__content">Everyone who hears the advert can see the location. Use a rough one if the repeater is at your home.</div></aside>
 <div class="sl-heading-wrapper level-h2"><h2 id="change-its-settings">Change its settings</h2><a class="sl-anchor-link" href="#change-its-settings"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Change its settings”</span></a></div>
-<p>Open the <strong>Settings</strong> tab. MeshDen asks the repeater for each setting in turn, so they take a few seconds to appear.</p>
+<p>Open the <strong>Settings</strong> tab. Nothing is sent until you ask for it, because every question and answer is passed on by the repeaters in between.</p>
+<ul>
+<li><strong>Read</strong> beside a setting asks for just that one.</li>
+<li><strong>Read all</strong> asks for all eight, which sends at least 16 messages. <strong>Stop</strong> ends it early.</li>
+</ul>
+<p>MeshDen keeps the answers on your computer and shows how old each one is, such as <strong>Read 3h ago</strong>. Choose that to ask again, especially if someone else also manages the repeater. In MeshDen 0.5.0, opening the tab reads everything.</p>
 <p>Change one, then choose <strong>Save</strong> beside it. It says <strong>Not saved yet</strong> until you do, and <strong>Saved</strong> once the repeater confirms it.</p>
 <table>
 <thead>
