@@ -56,24 +56,28 @@
 </header>
 
   <main class="prose">
-    <p class="updated">Last updated 24 December 2026. Covers MeshDen 0.5.1 and this website.</p>
+    <p class="updated">Last updated 26 December 2026. Covers MeshDen 0.6.0 and this website.</p>
 
     <h2>On your computer</h2>
     <ul>
       <li><strong>Your history.</strong> Messages, contacts, channels, repeater readings and your settings are kept in a database in your user folder. For each channel message, that includes which repeaters your radio heard it from and how strong the signal was. All of it stays there, unless you share it with your own other computers (see below). Delete MeshDen's folder and it's gone.</li>
       <li><strong>Repeater answers.</strong> When you ask a repeater for its settings or status, MeshDen keeps the last answers on that computer, in MeshDen's app data in your user folder. That includes the owner details, if you read them, but never passwords.</li>
+      <li><strong>Map areas you save</strong> for use offline, until you delete them. If you estimate a repeater's coverage, MeshDen also remembers its antenna details and any exact spot you set for it. That spot isn't put in adverts or shared with your other computers.</li>
+      <li><strong>Adverts, for the spam filters.</strong> The filters are experimental, and off unless you turn them on. While they're on, MeshDen keeps the adverts your radio hears: each radio's name and public key, when it was heard and how strongly, and the repeaters the advert came through. It uses them to suggest when someone you've ignored may be back under a new name. Each time it starts, it deletes those older than 30 days. It never works out where anyone is.</li>
       <li><strong>Channel keys</strong> are read from your radio when you connect and held in memory only. They're never written to disk.</li>
       <li><strong>Repeater and room passwords</strong>, if you choose to save them, go in your system's keychain (Windows Credential Manager, the macOS Keychain, or your Linux desktop's password store), never in the database or the logs. Passwords and keys you type in a repeater's console are left out of the history too. Versions before 0.3.0 kept them; 0.3.2 removes those the first time it starts.</li>
       <li><strong>Logs.</strong> MeshDen keeps a log of what it did, such as connecting and any errors, one file per day for the last 7 days, to help fix problems. Logs don't include message text, channel keys or passwords. If MeshDen crashes, it keeps a short crash report beside them.</li>
     </ul>
 
     <h2>Over the internet</h2>
-    <p>MeshDen uses the internet for two things, and nothing else:</p>
+    <p>MeshDen uses these three services, and nothing else:</p>
     <ul>
       <li><strong>GitHub</strong>, to check for updates: shortly after MeshDen starts and every six hours, and when you press Check now. It reads a small file listing the latest version. An update downloads from GitHub only when you choose to install it. You can turn the automatic check off in Settings &rsaquo; Updates.</li>
-      <li><strong>OpenStreetMap</strong>, for map tiles, only while the map is open. The tiles requested show which area you're looking at.</li>
+      <li><strong>OpenFreeMap</strong>, for the map: while a map is open, when you save an area for use offline, and when you estimate a repeater's coverage. What MeshDen asks for shows which area you're looking at.</li>
+      <li><strong>Mapterhorn</strong>, for the height of the land, only when you estimate a repeater's coverage. What MeshDen asks for shows the area around the repeater, but not the repeater, its antenna or its exact spot. The estimate is worked out on your computer.</li>
     </ul>
-    <p>As with any website, these services see your IP address when MeshDen asks them for something. Their own privacy policies apply: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>. MeshDen sends them nothing else: no identifier, no usage data and no messages.</p>
+    <p>As with any website, these services see your IP address when MeshDen asks them for something. Their own privacy policies apply: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, <a href="https://openfreemap.org/privacy/">OpenFreeMap</a>, <a href="https://mapterhorn.com/privacy-policy/">Mapterhorn</a>. They also see the technical details any browser or app sends, such as its name and version. MeshDen sends them nothing else: nothing that identifies you or your radio, no usage data and no messages.</p>
+    <p>Some links open a page in your browser. <strong>Open it on the official map</strong> is one: it gives <a href="https://map.meshcore.io/">map.meshcore.io</a> the repeater's public key, its advertised location and the antenna details you typed, but never the exact spot you set.</p>
 
     <h2>On your local network</h2>
     <p>Two features use your own network, and only if you choose them:</p>

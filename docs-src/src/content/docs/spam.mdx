@@ -1,0 +1,38 @@
+---
+title: Ignore people and filter spam
+description: Fold away messages from people you don't want to read, and spot them when they change their name.
+---
+
+import { Aside } from "@astrojs/starlight/components";
+
+## Ignore someone
+
+Right-click their name in a channel and choose **Ignore**. Their messages fold into one line, and don't notify you or count as unread. Choose **Show** to read them.
+
+To undo it, open **Settings › People** and choose **Stop ignoring**.
+
+Channel messages carry only a name, which anyone can type. So someone who changes their name gets through until you ignore the new one, and another person using the same name is ignored too.
+
+## Turn on the spam filters
+
+The filters help with people who keep changing their name. They're experimental, and off until you turn on **Settings › Experimental › Spam filters**.
+
+- **Look-alike names:** ignoring "Max" also folds "M.a.x" and "M4X".
+- **Words:** messages containing a word, phrase or link you add fold away, whoever sent them. Only whole words count.
+
+Nothing is deleted. Choose **Show** to read a folded message.
+
+## Find someone under a new name
+
+This needs MeshDen 0.6.0 or later, with the spam filters on.
+
+**Possibly someone you've ignored**, further down the same page, lists new names that share signs with people you ignore. Their messages may arrive through the same repeaters, or their radio may have used an ignored name before. **Details** shows the reasons.
+
+For each name, choose:
+
+- **Ignore**, if you think it's them.
+- **Not them**, to take the name off the list for good.
+
+<Aside type="caution">The list can be wrong, and it won't catch everyone. A neighbour of someone you ignore can look the same, so read their messages before you decide. MeshDen never hides anyone because of this list.</Aside>
+
+To make it work, MeshDen keeps the adverts your radio hears for 30 days while the filters are on. They stay on your computer. It compares repeaters, and never works out where anyone is.

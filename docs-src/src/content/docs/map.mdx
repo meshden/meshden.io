@@ -1,0 +1,63 @@
+---
+title: Use the map
+description: See your mesh on a map, save areas for use offline, estimate a repeater's coverage and tidy your contacts.
+---
+
+import { Steps, Aside } from "@astrojs/starlight/components";
+
+Choose **Map** in the sidebar to see every node that shares its position. Click one for its details.
+
+<Aside>This page is for MeshDen 0.6.0 or later. Nothing on it sends anything over the mesh.</Aside>
+
+## Save an area for offline use
+
+The map loads from the internet. Save the places you'll need before you go somewhere without it.
+
+<Steps>
+
+1. Choose **Offline maps**, and move the map until it shows the area you want.
+
+2. Choose **Save what's on screen**. MeshDen shows the size and how much detail you'll get. For more detail, zoom in and check again.
+
+3. Name it and choose **Download this area**.
+
+</Steps>
+
+Each area can be up to 50 MB. To get the latest map for one, choose **Update** beside it. Without the internet, your saved areas keep their detail and the rest of the map is coarser.
+
+## Estimate a repeater's coverage
+
+MeshDen can shade where a repeater can probably be heard, from its antenna and the land around it. This needs the internet, even in a saved area.
+
+<Steps>
+
+1. Click a repeater on the map and choose **Estimate coverage**. It's also under **Location** in the repeater's **Overview** tab.
+
+2. Type its antenna's height above the ground and its gain. Check the power.
+
+3. Under **Heard by**, choose who's listening: someone's handheld, or another repeater 10 m up.
+
+4. Choose **Estimate**.
+
+</Steps>
+
+Darker or stronger shading means a stronger signal. The faintest part, **Now and then**, is where some messages may get through.
+
+If the repeater's advertised location is only rough, choose **Set exact spot** and click where it really is. The exact spot stays on your computer.
+
+**Really heard directly** lists the repeaters it exchanges messages with, going by the messages your radio has received. Repeaters sit higher than a handheld, so set **Heard by** to **Another repeater** before you compare.
+
+<Aside type="caution">It's an estimate. It knows about hills and woods, but not buildings, interference or an antenna that favours one direction. Test on the spot before you rely on it.</Aside>
+
+### Try a spot before you build
+
+Choose **Plan a repeater** above the map, pick a spot, and estimate it the same way.
+
+## Favourite or remove a contact
+
+Right-click a node on the map or in **Contacts**. You can also click it on the map and choose **More…**.
+
+- **Add to favourites** puts a star on it and moves it to the top of its group. The mark is kept on your companion, so other MeshCore apps can use it too. Favourites stay when you remove old contacts.
+- **Remove contact…** takes it off your companion, the list and the map. Your messages stay. It comes back if your companion hears it again.
+
+If MeshDen is logging a repeater, turn that off in its **Logging** tab before you remove it.

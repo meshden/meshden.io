@@ -12,6 +12,10 @@ New here? Do these in order:
 
 Run a repeater? [Manage it](/docs/repeaters/) from MeshDen, and put it on the map.
 
+Want to see your mesh, or use the map offline? [Use the map](/docs/map/).
+
+Too much noise in a channel? [Ignore people and filter spam](/docs/spam/).
+
 Have more than one computer? [Share one radio](/docs/share/) between them, at home or away.
 
 Something not working? [Fix a problem](/docs/fix/) lists the messages MeshDen shows and what to do about each.
